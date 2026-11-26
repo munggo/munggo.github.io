@@ -471,7 +471,7 @@
         <div class="metric" data-i18n="m1"><b>20년+</b><span>개발 경력</span></div>
         <div class="metric" data-i18n="m2"><b>20명</b><span>최대 조직 규모 운영</span></div>
         <div class="metric" data-i18n="m3"><b>14개 지점</b><span>GateKeeper 확산 진행</span></div>
-        <div class="metric" data-i18n="m4"><b>앱 4개</b><span>1인 개발 · iOS 출시</span></div>
+        <div class="metric" data-i18n="m4"><b>앱 4개</b><span>1인 개발 · iOS·Android 출시</span></div>
       </div>
     </div>
 
@@ -486,7 +486,7 @@
           <span class="case-period" data-i18n="case_gk_period">버핏서울 · 2026.02 ~ 현재</span>
         </div>
         <p class="case-sub" data-i18n="case_gk_sub">외산 출입기기를 대체하는 자체 출입 통제 시스템 — 하드웨어·펌웨어·서버·운영까지 직접 설계·개발</p>
-        <ul class="case-tags" data-i18n="case_gk_tags"><li>2개 지점 운영</li><li>사우나 스피드게이트 운영(2026.10)</li><li>14개 지점 33대 확산 중</li><li>단위 테스트 612건</li></ul>
+        <ul class="case-tags" data-i18n="case_gk_tags"><li>4개 지점 16대 운영</li><li>사우나 스피드게이트 운영(2026.10)</li><li>14개 지점 33대 확산 중</li><li>단위 테스트 757건</li></ul>
         <details>
           <summary><span class="detail-toggle" data-i18n="more">상세</span></summary>
           <ol class="flow">
@@ -504,11 +504,11 @@
             <dt data-i18n="gk_t3">스피드게이트</dt>
             <dd data-i18n="gk_d3">마포 사우나 입·출구, 2026.10.08 운영 시작. 입구는 체크인 전 예약자만 캐시해 즉시 개방하고 15초 뒤 캐시를 지워 재입장 차단, 출구는 서버 판정과 동시에 자동 체크아웃·초과요금 청구. 서버 장애 시 입구는 닫고 출구는 여는 비대칭 설계</dd>
             <dt data-i18n="gk_t4">안정성</dt>
-            <dd data-i18n="gk_d4">8계층 자가 복구 워치독, OTA(SHA256 검증·버전 가드·자동 롤백), 원격 재부팅·구역 변경·시간제 개방, 하드웨어 없이 도는 단위 테스트 10개 스위트 612건</dd>
+            <dd data-i18n="gk_d4">8계층 자가 복구 워치독, 명단·마스터 QR을 플래시에 사본으로 남겨 인터넷 없이 재부팅해도 출입 유지, OTA(SHA256 검증·버전 가드·자동 롤백), 원격 재부팅·구역 변경·시간제 개방, 하드웨어 없이 도는 단위 테스트 12개 스위트 757건</dd>
             <dt data-i18n="gk_t5">문제 해결</dt>
             <dd data-i18n="gk_d5">사우나 첫 태깅 허용률 91.8%→45.3% 회귀를 이벤트 데이터로 추적해 유휴 커넥션 재사용 원인 수정. 운동복 게이트 스캐너 단절(하루 최대 45건)을 락 릴레이 접점 아크 노이즈로 규명, 무접점 릴레이 교체 후 0건</dd>
             <dt data-i18n="gk_t6">확산</dt>
-            <dd data-i18n="gk_d6">바이오스타 33대 1:1 대체 계획 — 부품 BOM·예산 산정, 발주, 3D 프린팅 케이스·단말 제작 매뉴얼 표준화</dd>
+            <dd data-i18n="gk_d6">바이오스타 33대 1:1 대체 — 부품 BOM·예산 산정, 발주, 3D 프린팅 케이스·단말 제작 매뉴얼과 지점 전환 점검표 표준화, 2026.11 기준 5대 교체</dd>
           </dl>
         </details>
       </div>
@@ -537,13 +537,13 @@
             <dt data-i18n="ai_t3">제품 기능</dt>
             <dd data-i18n="ai_d3">러닝 수업 소개문 생성 API: 운영 데이터로 모델 5개 설정을 블라인드 평가해 Sonnet 5 채택(Opus 대비 품질 95%, 지연 42%↓). 좌표 대신 경로 형태를 넣어 지명 환각을 없애고 입력 토큰을 1/37로</dd>
             <dt data-i18n="ai_t4">에이전트</dt>
-            <dd data-i18n="ai_d4">기술지원 요청 412건을 분석해 유형 체계를 만들고 Claude 조사 에이전트를 실채널에 적용 — SELECT 전용 DB 계정과 MCP 화이트리스트로 조사만 하는 구조, 단위 테스트 386건</dd>
+            <dd data-i18n="ai_d4">기술지원 요청 412건을 분석해 유형 체계를 만들고 Claude 조사 에이전트를 실채널에 적용 — SELECT 전용 DB 계정과 MCP 화이트리스트로 조사만 하는 구조, 단위 테스트 424건. 2026.10 사내 운영 봇으로 이관</dd>
             <dt data-i18n="ai_t5">검증 설계</dt>
             <dd data-i18n="ai_d5">로그 대신 결과 수치를 매일 확인하는 파이프라인 건강점검, AI 판정을 규칙으로 되짚는 보호 가드, "검증 없이 완료 보고 금지"를 에이전트 작업 규칙으로 강제</dd>
             <dt data-i18n="ai_t6">로컬 AI</dt>
             <dd data-i18n="ai_d6">Apple Silicon(MLX)에서 Qwen3-TTS·Kokoro·Whisper 등 오픈 모델을 직접 운용 — 여행 앱 음성 안내 7,000여 곳 생성·자동 검수, 학습 앱 STT·TTS. Mac Studio 기반 로컬 AI 머신으로 여러 모델을 비교 평가하고, 업무와 개인 비서를 아우르는 통합 에이전트 환경을 준비 중</dd>
             <dt data-i18n="ai_t7">개인</dt>
-            <dd data-i18n="ai_d7">16개월째 Claude Code로 개발 — 앱 4개를 혼자 출시(2026년 커밋 1,000건 이상), Blinq는 첫 커밋 51일 만에 App Store·Google Play 동시 출시, Tando는 착수 일주일 만에 App Store 출시</dd>
+            <dd data-i18n="ai_d7">16개월째 Claude Code로 개발 — 앱 4개를 혼자 출시(2026년 커밋 2,600건 이상), Blinq는 첫 커밋 51일 만에 App Store·Google Play 동시 출시, Tando는 착수 일주일 만에 App Store 출시</dd>
           </dl>
         </details>
       </div>
@@ -554,8 +554,8 @@
           <span class="case-title" data-i18n="case_perf_title">운영 인프라·성능</span>
           <span class="case-period" data-i18n="case_perf_period">버핏서울 · 2025 ~ 2026</span>
         </div>
-        <p class="case-sub" data-i18n="case_perf_sub">느린 API, 높은 DB 부하, 늘어나는 모니터링 비용을 병목 순서대로 하나씩 해결</p>
-        <ul class="case-tags" data-i18n="case_perf_tags"><li>RDS → Aurora 무중단 전환 · 유실 0</li><li>DB 부하 70% → 10%</li><li>주요 API 응답 60~84%↓</li><li>Datadog 비용 58%↓</li></ul>
+        <p class="case-sub" data-i18n="case_perf_sub">느린 API와 높은 DB 부하를 병목 순서대로 하나씩 해결</p>
+        <ul class="case-tags" data-i18n="case_perf_tags"><li>RDS → Aurora 무중단 전환 · 유실 0</li><li>DB 부하 70% → 10%</li><li>주요 API 응답 60~84%↓</li></ul>
         <details>
           <summary><span class="detail-toggle" data-i18n="more">상세</span></summary>
           <div class="chart">
@@ -574,8 +574,6 @@
             <dd data-i18n="pf_d2">쿼리 분석·인덱스 최적화와 Couchbase 캐싱으로 DB 부하 70% → 10%</dd>
             <dt data-i18n="pf_t3">전환</dt>
             <dd data-i18n="pf_d3">RDS → Aurora: 전날 리허설 후 새벽 1시간 45분 만에 전환, 데이터 유실 0. APM 에이전트(ddtrace) 문제는 전환 전에 미리 해소</dd>
-            <dt data-i18n="pf_t4">비용</dt>
-            <dd data-i18n="pf_d4">Datadog 로그·APM·개발/스테이징 에이전트를 줄여 월 $1,134 → $475 (연 약 $7,900 절감)</dd>
           </dl>
         </details>
       </div>
@@ -587,7 +585,7 @@
           <span class="case-period" data-i18n="case_trip_period">개인 프로젝트 · 2025 ~ 현재</span>
         </div>
         <p class="case-sub" data-i18n="case_trip_sub">한국 문화유산·관광지 위치 기반 여행 앱 — 수집부터 번역·배포까지 혼자 운영하는 자동화 파이프라인</p>
-        <ul class="case-tags" data-i18n="case_trip_tags"><li>장소 17,011곳</li><li>10개 언어</li><li>하루 2회 자동 배포</li><li>증분 패치 69MB → 1MB 미만</li></ul>
+        <ul class="case-tags" data-i18n="case_trip_tags"><li>장소 16,927곳</li><li>10개 언어</li><li>하루 2회 자동 배포</li><li>증분 패치 69MB → 1MB 미만</li></ul>
         <details>
           <summary><span class="detail-toggle" data-i18n="more">상세</span></summary>
           <ol class="flow">
@@ -622,13 +620,15 @@
         <div class="career-desc" data-i18n="c1_desc">개발팀 6명 총괄, 20+ 서비스 아키텍처 설계 및 운영</div>
         <div class="career-stack">AWS, Docker, PostgreSQL, Couchbase, Redis/Valkey · Python, Django, FastAPI, Rust (Axum)</div>
         <ul class="career-projects cp-list">
-          <li class="cp"><span class="cp-label" data-i18n="c1_l6">IoT</span><div class="cp-body"><span data-i18n="c1_p6">GateKeeper 자체 출입 통제 시스템(하드웨어 + ESP32 펌웨어 + API + OTA)<br>2개 지점 운영 · 사우나 스피드게이트 운영 시작(2026.10) · 14개 지점 바이오스타 33대 대체 확산 중</span><a href="#case-gk" class="case-link" data-i18n="see_case">사례 보기</a></div></li>
+          <li class="cp"><span class="cp-label" data-i18n="c1_l6">IoT</span><div class="cp-body"><span data-i18n="c1_p6">GateKeeper 자체 출입 통제 시스템(하드웨어 + ESP32 펌웨어 + API + OTA)<br>4개 지점 16대 운영 · 사우나 스피드게이트 운영 시작(2026.10) · 14개 지점 바이오스타 33대 대체 확산 중</span><a href="#case-gk" class="case-link" data-i18n="see_case">사례 보기</a></div></li>
           <li class="cp"><span class="cp-label" data-i18n="c1_l1">서비스 출시</span><div class="cp-body"><span data-i18n="c1_p1">BG 2.0 · BG Web/App 3.0 · TB Operation Package · 법인·단체 대량구매 쿠폰<br>CNF 유산소 실시간 대시보드(데이터 전송량 70% 절감) · 광고 수익화 대시보드</span></div></li>
           <li class="cp"><span class="cp-label" data-i18n="c1_l11">제품 정의·협업</span><div class="cp-body"><span data-i18n="c1_p11">런포트 PM×Dev 위클리 등 기획 회의 주재<br>스피드게이트 초과요금·재입장 정책을 기능 정의 단계부터 설계<br>PM이 직접 만든 결과물의 배포·PR 리뷰 체계 마련</span></div></li>
-          <li class="cp"><span class="cp-label" data-i18n="c1_l8">무인·현장 운영</span><div class="cp-body"><span data-i18n="c1_p8">런포트(마포) 키오스크·출입 게이트 연동 — 예약 시간대 출입, 게이트 개방 시 자동 체크인<br>토스 결제 단말기 연동</span></div></li>
-          <li class="cp"><span class="cp-label" data-i18n="c1_l4">인프라·성능</span><div class="cp-body"><span data-i18n="c1_p4">RDS → Aurora 무중단 전환(데이터 유실 0) · DB 부하 70% → 10%<br>주요 API 응답 60~84% 단축 · Redis 캐싱·Queue 분리 · Datadog 비용 58% 절감</span><a href="#case-perf" class="case-link" data-i18n="see_case">사례 보기</a></div></li>
-          <li class="cp"><span class="cp-label" data-i18n="c1_l5">아키텍처</span><div class="cp-body"><span data-i18n="c1_p5">Rust 마이크로서비스 5개 구축 — 메시징 3 · 인증 · 이벤트 처리<br>메시지·푸시·인증을 Django 모놀리스에서 분리</span></div></li>
-          <li class="cp"><span class="cp-label" data-i18n="c1_l10">업무 자동화·AI</span><div class="cp-body"><span data-i18n="c1_p10">기술지원 요청 슬랙 봇(요청 412건 분석 기반 자동 분류) · LLM 러닝 수업 소개문 생성 API<br>React Native OTA 코드 푸시 서버 자체 구축(서버리스)</span><a href="#case-ai" class="case-link" data-i18n="see_case">사례 보기</a></div></li>
+          <li class="cp"><span class="cp-label" data-i18n="c1_l8">무인·현장 운영</span><div class="cp-body"><span data-i18n="c1_p8">런포트(마포) 키오스크·출입 게이트 연동 — 예약 시간대 출입, 게이트 개방 시 자동 체크인<br>신발 셀프 대여·반납 키오스크(RFID, 2025.12 운영) · 토스 결제 단말기 연동</span></div></li>
+          <li class="cp"><span class="cp-label" data-i18n="c1_l4">인프라·성능</span><div class="cp-body"><span data-i18n="c1_p4">RDS → Aurora 무중단 전환(데이터 유실 0) · DB 부하 70% → 10%<br>주요 API 응답 60~84% 단축 · Redis 캐싱·Queue 분리</span><a href="#case-perf" class="case-link" data-i18n="see_case">사례 보기</a></div></li>
+          <li class="cp"><span class="cp-label" data-i18n="c1_l12">관측·로그</span><div class="cp-body"><span data-i18n="c1_p12">로그 분석 내재화 — Sentry·Datadog을 대체하는 S3 로그 저장소·1분 집계·이상 점검 알림<br>AI 일간·주간 리포트 · 미확인 건 자동 조사(2026.11)</span></div></li>
+          <li class="cp"><span class="cp-label" data-i18n="c1_l13">배포·보안</span><div class="cp-body"><span data-i18n="c1_p13">전용 DB를 쓰는 공용 검수 환경 구축 · Django·인증 서버 무중단 배포<br>서비스 전반 보안 점검·취약점 수정</span></div></li>
+          <li class="cp"><span class="cp-label" data-i18n="c1_l5">아키텍처</span><div class="cp-body"><span data-i18n="c1_p5">Rust 마이크로서비스 6개 구축 — 메시징 3 · 인증 · 이벤트 처리 · 러닝 데이터<br>메시지·푸시·인증을 Django 모놀리스에서 분리</span></div></li>
+          <li class="cp"><span class="cp-label" data-i18n="c1_l10">업무 자동화·AI</span><div class="cp-body"><span data-i18n="c1_p10">기술지원 요청 슬랙 봇(요청 412건 분석 기반 자동 분류, 2026.10 사내 봇으로 이관) · LLM 러닝 수업 소개문 생성 API<br>AI 메모 판정 API(규칙 + 미세 조정 모델 2개, 운영 메모 15만 건으로 오탐 점검) · React Native OTA 코드 푸시 서버 자체 구축(서버리스)</span><a href="#case-ai" class="case-link" data-i18n="see_case">사례 보기</a></div></li>
           <li class="cp"><span class="cp-label" data-i18n="c1_l7">발표</span><div class="cp-body"><span data-i18n="c1_p7">Couchbase APAC Partner Connect 2025(발리) — 버핏서울 도입 사례<br>세션당 API 호출 37 → 10회(70%↓)</span><a href="https://www.couchbase.com/content/case-study-high-tech/butfitSeoul-case-study" target="_blank" class="case-link" data-i18n="c1_p7_link">케이스 스터디</a></div></li>
         </ul>
       </div>
@@ -780,20 +780,49 @@
             <li data-i18n="p_tando1">턴제 탱크 포격 게임 — 착수 일주일 만에 iOS 출시(2026.10), 3주 동안 1.8.0까지 업데이트</li>
             <li data-i18n="p_tando2">파괴되는 지형과 흙·탱크 낙하 물리, 정수 연산 결정론 시뮬레이션</li>
             <li data-i18n="p_tando3">Game Center 온라인 대전, 근처 기기 2~8명 대전(명령만 주고받고 기기마다 같은 시뮬레이션)</li>
-            <li data-i18n="p_tando4">탱크 7종, 나라별 스토리 모드와 보스전, 업데이트마다 새 나라 장</li>
+            <li data-i18n="p_tando4">탱크 7종, 8개 나라 64개 스테이지의 스토리 모드와 나라별 보스전</li>
             <li data-i18n="p_tando5">다국어 14개 언어, 무료·광고 없음</li>
+          </ul>
+        </div>
+
+        <!-- Antenna -->
+        <div class="project-item">
+          <div class="project-header">
+            <a href="https://github.com/munggo/antenna" target="_blank" class="project-name">Antenna 🔗</a>
+            <span class="project-year">2026</span>
+          </div>
+          <div class="project-stack">Swift (SwiftUI, SwiftTerm, WidgetKit), Node.js, tmux, APNs</div>
+          <ul class="project-desc">
+            <li data-i18n="p_ant1">맥에서 도는 Claude Code 등 AI 코딩 에이전트 세션을 아이폰에서 이어 쓰는 앱 — 오픈소스 공개(2026.11, Apache 2.0)</li>
+            <li data-i18n="p_ant2">tmux 탭마다 채팅 화면(승인·질문 카드)과 터미널 화면, 맥·폰 어디서 쳐도 같은 세션</li>
+            <li data-i18n="p_ant3">중계 서버 없이 맥 브리지와 직접 연결(기기별 토큰), 승인·질문·작업 완료 푸시 알림</li>
+            <li data-i18n="p_ant4">오래 걸리는 일은 백그라운드 탭으로, 단축어로 폰에서 맥 AI에게 일 시키기, 구독 사용량 표시</li>
+          </ul>
+        </div>
+
+        <!-- mochiowl -->
+        <div class="project-item">
+          <div class="project-header">
+            <a href="https://mochiowl.com" target="_blank" class="project-name">mochiowl 🔗</a>
+            <span class="project-year">2026</span>
+          </div>
+          <div class="project-stack">TypeScript, AWS (S3, CloudFront)</div>
+          <ul class="project-desc">
+            <li data-i18n="p_mochi1">가입 없이 쓰는 무료 생활 도구 사이트 — 14개 언어로 공개(2026.11)</li>
+            <li data-i18n="p_mochi2">디데이·나이 계산기, 글자 수 세기, 타이머·스톱워치, 돌림판, 사다리타기, 타로 등 11종, 196쪽</li>
+            <li data-i18n="p_mochi3">계산은 모두 브라우저에서(서버 없음), 스크립트 없이도 읽히는 정적 HTML로 검색 노출 대응</li>
           </ul>
         </div>
 
         <!-- Blinq -->
         <div class="project-item">
           <div class="project-header">
-            <a href="https://blinq.aju.st" target="_blank" class="project-name">Blinq 🔗</a>
+            <span class="project-name">Blinq</span>
             <span class="project-year">2026</span>
           </div>
           <div class="project-stack">Swift (SwiftUI), Kotlin (Compose), FastAPI, PostgreSQL, AWS</div>
           <ul class="project-desc">
-            <li data-i18n="p_blinq1">시크릿 크러시 매칭 앱 — iOS·Android 출시(2026.04)</li>
+            <li data-i18n="p_blinq1">시크릿 크러시 매칭 앱 — iOS·Android 출시(2026.04), 2026.11 서비스 종료</li>
             <li data-i18n="p_blinq2">자체 OTP 인증, FCM + SMS 폴백, 인앱 결제(StoreKit 2 / Google Play Billing)</li>
             <li data-i18n="p_blinq3">포인트 시스템, 익명 질문, 타로/운세, 출석 보상</li>
             <li data-i18n="p_blinq4">다국어 17개 언어, 스크린샷 자동화 192장</li>
@@ -816,6 +845,20 @@
           </ul>
         </div>
 
+        <!-- 길동무 -->
+        <div class="project-item">
+          <div class="project-header">
+            <span class="project-name" data-i18n="p_gil_name">길동무</span>
+            <span class="project-year">2026</span>
+          </div>
+          <div class="project-stack">Kotlin (Android Automotive, Pleos Vehicle SDK), TTS, AWS S3</div>
+          <ul class="project-desc">
+            <li data-i18n="p_gil1">차량용 이야기 앱 — 현대차그룹 Pleos 차량용 앱 공모전 출품(2026.11)</li>
+            <li data-i18n="p_gil2">차량 신호(내비 남은 시간·뒷좌석 벨트·뒷문·충전)에 맞춰 근처 명소 이야기와 오디오북 편성</li>
+            <li data-i18n="p_gil3">전국 명소 이야기 1,553편, 반려동물 입장 안내 819건, 도착 시간에 맞춰 끝나는 그림 오디오북 4편</li>
+          </ul>
+        </div>
+
         <!-- TripPing -->
         <div class="project-item">
           <div class="project-header">
@@ -824,9 +867,9 @@
           </div>
           <div class="project-stack">Swift (SwiftUI), Kotlin (Compose), FastAPI, PostgreSQL + PostGIS</div>
           <ul class="project-desc">
-            <li><span data-i18n="p_trip1">한국 문화유산·관광지 위치 기반 여행 앱 — iOS 출시(2026.03)</span><a href="#case-trip" class="case-link" data-i18n="see_case">사례 보기</a></li>
-            <li data-i18n="p_trip2">17,011개 장소, 131,321장 사진, 635개 역사 이벤트</li>
-            <li data-i18n="p_trip3">동적 지오펜싱, 방문 기록 자동 감지, 음성 안내(공식 오디오 가이드 1,961곳, 자체 TTS 7,257곳)</li>
+            <li><span data-i18n="p_trip1">한국 문화유산·관광지 위치 기반 여행 앱 — iOS 출시(2026.03), Android 출시(2026.11)</span><a href="#case-trip" class="case-link" data-i18n="see_case">사례 보기</a></li>
+            <li data-i18n="p_trip2">16,927개 장소, 134,881장 사진, 589개 역사 이벤트</li>
+            <li data-i18n="p_trip3">동적 지오펜싱, 방문 기록 자동 감지, 음성 안내(공식 오디오 가이드 1,993곳, 자체 TTS 7,263곳)</li>
             <li data-i18n="p_trip4">다국어 10개 언어, 하루 2회 자동 수집·번역·배포 파이프라인(S3 + CloudFront), 증분 패치 69MB → 1MB 미만</li>
             <li data-i18n="p_trip5">2026 관광데이터 활용 공모전(한국관광공사) 웹·앱 개발 부문 우수상(한국관광공사 사장상)</li>
           </ul>
@@ -1005,13 +1048,13 @@
         m1: '<b>20+ yrs</b><span>in software engineering</span>',
         m2: '<b>20</b><span>engineers in the largest org I led</span>',
         m3: '<b>14 branches</b><span>GateKeeper rollout underway</span>',
-        m4: '<b>4 apps</b><span>built solo, live on iOS</span>',
+        m4: '<b>4 apps</b><span>built solo, shipped on iOS & Android</span>',
 
         // 대표 성과
         see_case: 'See case',
         case_gk_period: 'Butfit Seoul · 2026.02 ~ Present',
         case_gk_sub: 'In-house access control replacing third-party devices — hardware, firmware, server, and operations, designed and built myself',
-        case_gk_tags: '<li>Live at 2 branches</li><li>Sauna speed gate live (Oct 2026)</li><li>Rolling out: 33 units, 14 branches</li><li>612 unit tests</li>',
+        case_gk_tags: '<li>Live at 4 branches, 16 units</li><li>Sauna speed gate live (Oct 2026)</li><li>Rolling out: 33 units, 14 branches</li><li>757 unit tests</li>',
         gk_f1: '<b>App QR</b>AES-256-GCM · 35s expiry',
         gk_f2: '<b>Scanner</b>USB HID input',
         gk_f3: '<b>ESP32-S3</b>Instant decision from PSRAM member cache',
@@ -1019,8 +1062,8 @@
         gk_f_note: '⇅ Server (Django API): roster sync every 60s · real-time re-check on cache miss · access event collection · OTA',
         case_perf_title: 'Infrastructure & Performance',
         case_perf_period: 'Butfit Seoul · 2025 ~ 2026',
-        case_perf_sub: 'Worked through slow APIs, high DB load, and growing monitoring costs, one bottleneck at a time',
-        case_perf_tags: '<li>Zero-downtime RDS → Aurora · no data loss</li><li>DB load 70% → 10%</li><li>Key API latency −60–84%</li><li>Datadog cost −58%</li>',
+        case_perf_sub: 'Worked through slow APIs and high DB load, one bottleneck at a time',
+        case_perf_tags: '<li>Zero-downtime RDS → Aurora · no data loss</li><li>DB load 70% → 10%</li><li>Key API latency −60–84%</li>',
         ch_title: 'Response time before/after Django caching',
         ch_caption: 'Full bar = before, dark part = after',
         ch_1: 'Place',
@@ -1034,8 +1077,6 @@
         pf_d2: 'Query analysis, index optimization, and Couchbase caching took DB load from 70% to 10%',
         pf_t3: 'Migration',
         pf_d3: 'RDS → Aurora: rehearsed the day before, then cut over in 1h 45m overnight with no data loss. APM agent (ddtrace) issues were resolved ahead of the cutover',
-        pf_t4: 'Cost',
-        pf_d4: 'Trimmed Datadog logs, APM, and dev/staging agents: $1,134 → $475 per month (about $7,900 saved per year)',
         case_ai_title: 'AI Agents: Adoption & Practice',
         case_ai_period: 'Butfit Seoul · Personal · 2025.07 ~ Present',
         case_ai_sub: 'Took Claude Code from a personal tool to a team standard and into product features — designing verification in step with the speed agents bring',
@@ -1051,16 +1092,16 @@
         ai_t3: 'Product',
         ai_d3: 'Running-class description API: blind-evaluated 5 model configurations on production data and chose Sonnet 5 (95% of Opus quality, 42% lower latency). Feeding route shape instead of raw coordinates removed place-name hallucinations and cut input tokens to 1/37',
         ai_t4: 'Agents',
-        ai_d4: 'Analyzed 412 tech-support requests into a request taxonomy and deployed a Claude investigation agent to the live channel — investigation-only by design, with a SELECT-only DB account and an MCP allowlist; 386 unit tests',
+        ai_d4: 'Analyzed 412 tech-support requests into a request taxonomy and deployed a Claude investigation agent to the live channel — investigation-only by design, with a SELECT-only DB account and an MCP allowlist; 424 unit tests. Handed over to the in-house ops bot in Oct 2026',
         ai_t5: 'Verification',
         ai_d5: 'Daily pipeline health checks on result counts rather than logs, guard rules that double-check AI judgments, and "never report done without verification" enforced as an agent working rule',
         ai_t6: 'Local AI',
         ai_d6: 'Run open models such as Qwen3-TTS, Kokoro, and Whisper on Apple Silicon (MLX) — generated and auto-checked audio guides for 7,000+ places in the travel app, plus STT/TTS for a learning app. Preparing a Mac Studio–based local AI machine to benchmark multiple models and build an integrated agent for both work and personal assistance',
         ai_t7: 'Personal',
-        ai_d7: 'Building with Claude Code for 16 months — shipped 4 apps solo (1,000+ commits in 2026); Blinq launched on the App Store and Google Play 51 days after its first commit, and Tando reached the App Store one week after starting',
+        ai_d7: 'Building with Claude Code for 16 months — shipped 4 apps solo (2,600+ commits in 2026); Blinq launched on the App Store and Google Play 51 days after its first commit, and Tando reached the App Store one week after starting',
         case_trip_period: 'Personal project · 2025 ~ Present',
         case_trip_sub: 'Location-based Korean heritage & travel app — an automated pipeline from collection to translation and delivery, run solo',
-        case_trip_tags: '<li>17,011 places</li><li>10 languages</li><li>Auto-deployed twice a day</li><li>Incremental patches 69MB → under 1MB</li>',
+        case_trip_tags: '<li>16,927 places</li><li>10 languages</li><li>Auto-deployed twice a day</li><li>Incremental patches 69MB → under 1MB</li>',
         tp_f1: '<b>Collect</b>TourAPI · Odii',
         tp_f2: '<b>Refine & translate</b>10 languages · audio guides',
         tp_f3: '<b>Export</b>SQLite + incremental patches',
@@ -1090,11 +1131,15 @@
         c1_l11: 'Product',
         c1_p11: 'Chaired planning meetings including the RunPort PM×Dev weekly<br>Designed speed-gate overtime-billing and re-entry policies from the feature-definition stage<br>Set up deployment and PR review for PM-built work',
         c1_l4: 'Infra & perf',
-        c1_p4: 'Zero-downtime RDS → Aurora migration (no data loss) · DB load 70% → 10%<br>Key API latency cut 60–84% · Redis caching & queue separation · Datadog cost down 58%',
+        c1_p4: 'Zero-downtime RDS → Aurora migration (no data loss) · DB load 70% → 10%<br>Key API latency cut 60–84% · Redis caching & queue separation',
+        c1_l12: 'Observability',
+        c1_p12: 'In-house log analytics replacing Sentry and Datadog — S3 log store, 1-minute aggregation, anomaly alerts<br>AI daily and weekly reports · auto-investigation of unresolved issues (Nov 2026)',
+        c1_l13: 'Deploy & security',
+        c1_p13: 'Shared QA environment with a dedicated DB · zero-downtime deploys for Django and auth servers<br>Security review and vulnerability fixes across services',
         c1_l5: 'Architecture',
-        c1_p5: 'Built 5 Rust microservices — 3 messaging · auth · event processing<br>Split messaging, push, and auth out of the Django monolith',
+        c1_p5: 'Built 6 Rust microservices — 3 messaging · auth · event processing · running data<br>Split messaging, push, and auth out of the Django monolith',
         c1_l6: 'IoT',
-        c1_p6: 'GateKeeper in-house access control (hardware + ESP32 firmware + API + OTA)<br>Live at 2 branches · sauna speed gate live since Oct 2026 · replacing 33 BioStar units across 14 branches',
+        c1_p6: 'GateKeeper in-house access control (hardware + ESP32 firmware + API + OTA)<br>Live at 4 branches (16 units) · sauna speed gate live since Oct 2026 · replacing 33 BioStar units across 14 branches',
         more: 'Details',
         gk_t1: 'What',
         gk_d1: 'QR access system replacing third-party devices (Suprema BioStar), applying rules such as membership type and sauna reservation windows per zone',
@@ -1103,18 +1148,18 @@
         gk_t3: 'Speed gate',
         gk_d3: 'Mapo sauna entry/exit, live since Oct 8, 2026. Entry caches only not-yet-checked-in reservations for instant opening and evicts them 15s later to block re-entry; exit auto-checks out with overtime billing at the moment of the server decision. On server failure, entry fails closed and exit fails open',
         gk_t4: 'Reliability',
-        gk_d4: '8-layer self-healing watchdogs, OTA (SHA256 verification, version guard, auto rollback), remote reboot / zone change / timed open, 612 hardware-free unit tests across 10 suites',
+        gk_d4: '8-layer self-healing watchdogs, member list and master QR mirrored to flash so entry keeps working after a reboot with no internet, OTA (SHA256 verification, version guard, auto rollback), remote reboot / zone change / timed open, 757 hardware-free unit tests across 12 suites',
         gk_t5: 'Debugging',
         gk_d5: 'Traced a sauna first-tap approval drop (91.8% → 45.3%) through event data to idle connection reuse and fixed it. Diagnosed scanner disconnects at the gym-wear gate (up to 45/day) as relay contact arc noise; zero after switching to solid-state relays',
         gk_t6: 'Rollout',
-        gk_d6: 'Plan to replace 33 BioStar units 1:1 — parts BOM and budget, procurement, standardized 3D-printed cases and a build manual',
+        gk_d6: 'Replacing 33 BioStar units 1:1 — parts BOM and budget, procurement, standardized 3D-printed cases, a build manual, and a branch cutover checklist; 5 units replaced as of Nov 2026',
         c1_l7: 'Talk',
         c1_p7: 'Couchbase APAC Partner Connect 2025 (Bali) — Butfit Seoul adoption story<br>API calls per session 37 → 10 (−70%)',
         c1_p7_link: 'Case study',
         c1_l8: 'On-site ops',
-        c1_p8: 'RunPort (Mapo) kiosk and access gate integration — time-slot based entry, auto check-in on gate open<br>TOSS payment terminal integration',
+        c1_p8: 'RunPort (Mapo) kiosk and access gate integration — time-slot based entry, auto check-in on gate open<br>Self-service shoe rental and return kiosk (RFID, live since Dec 2025) · TOSS payment terminal integration',
         c1_l10: 'Automation & AI',
-        c1_p10: 'Tech-support Slack bot (auto-triage built from analysis of 412 requests) · LLM-generated running class description API<br>Self-hosted React Native OTA code-push server (serverless)',
+        c1_p10: 'Tech-support Slack bot (auto-triage built from analysis of 412 requests; handed over to the in-house bot in Oct 2026) · LLM-generated running class description API<br>AI memo moderation API (rules + 2 fine-tuned models, false positives checked against 150K production memos) · Self-hosted React Native OTA code-push server (serverless)',
 
         // 2. 데이터뱅크
         c2_name: 'Databank',
@@ -1174,9 +1219,16 @@
         p_tando1: 'Turn-based tank artillery game — shipped on iOS one week after starting (Oct 2026), updated to 1.8.0 within three weeks',
         p_tando2: 'Destructible terrain with falling soil and tanks, deterministic integer-only simulation',
         p_tando3: 'Game Center online matches and nearby multiplayer for 2–8 devices (only commands are exchanged; every device runs the same simulation)',
-        p_tando4: '7 tanks, a country-by-country story mode with boss battles, a new country chapter in every update',
+        p_tando4: '7 tanks, a story mode of 64 stages across 8 countries, with a boss battle in each country',
         p_tando5: '14 languages, free with no ads',
-        p_blinq1: 'Secret crush matching app — released on iOS and Android (Apr 2026)',
+        p_ant1: 'iPhone app for picking up AI coding agent sessions (such as Claude Code) running on a Mac — open source (Nov 2026, Apache 2.0)',
+        p_ant2: 'Per tmux tab, a chat view (approval and question cards) and a terminal view; type on the Mac or the phone, same session',
+        p_ant3: 'Connects straight to a bridge on the Mac with no relay server (per-device tokens); push notifications for approvals, questions, and finished work',
+        p_ant4: 'Long jobs move to background tabs, Shortcuts send work to the Mac AI from the phone, subscription usage at a glance',
+        p_mochi1: 'Free everyday tools site with no sign-up — launched in 14 languages (Nov 2026)',
+        p_mochi2: '11 tools across 196 pages: D-day and age calculators, character counter, timer and stopwatch, spinning wheel, ladder game, tarot, and more',
+        p_mochi3: 'All calculations run in the browser (no server); static HTML readable without scripts, built for search visibility',
+        p_blinq1: 'Secret crush matching app — released on iOS and Android (Apr 2026), service ended Nov 2026',
         p_blinq2: 'Custom OTP auth, FCM + SMS fallback, IAP (StoreKit 2 / Google Play Billing)',
         p_blinq3: 'Point system, anonymous questions, tarot/horoscope, daily check-in rewards',
         p_blinq4: '17 languages, 192 automated screenshots',
@@ -1185,9 +1237,13 @@
         p_party2: '7 decks, 697 questions, 12 wild card types, 50 penalty roulette items',
         p_party3: 'Works offline with a bundled DB, plus OTA content updates via S3',
         p_party4: '16 languages',
-        p_trip1: 'Location-based Korean heritage & tourism app — released on iOS (Mar 2026)',
-        p_trip2: '17,011 places, 131,321 photos, 635 historical events',
-        p_trip3: 'Dynamic geofencing, automatic visit detection, audio guides (1,961 official, 7,257 self-generated TTS)',
+        p_gil_name: 'Gildongmu',
+        p_gil1: 'In-car storytelling app — entry to the Hyundai Motor Group Pleos in-car app contest (Nov 2026)',
+        p_gil2: 'Schedules nearby landmark stories and audiobooks around vehicle signals (navigation ETA, rear seat belts, rear doors, charging)',
+        p_gil3: '1,553 landmark stories nationwide, 819 pet-access notes, and 4 illustrated audiobooks timed to end on arrival',
+        p_trip1: 'Location-based Korean heritage & tourism app — released on iOS (Mar 2026) and Android (Nov 2026)',
+        p_trip2: '16,927 places, 134,881 photos, 589 historical events',
+        p_trip3: 'Dynamic geofencing, automatic visit detection, audio guides (1,993 official, 7,263 self-generated TTS)',
         p_trip4: '10 languages, twice-daily automated collect/translate/deploy pipeline (S3 + CloudFront), incremental patches 69MB → under 1MB',
         p_trip5: '2026 Tourism Data Contest (Korea Tourism Organization), Web/App Dev track — Excellence Award (KTO President’s Award)',
         p_bc1: 'Mining pool setup (NOMP, YIIMP, P2Pool)',
