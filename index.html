@@ -356,6 +356,25 @@
     .deep-dive dt { color: var(--fg-muted); }
     .deep-dive dd { color: var(--fg-secondary); }
 
+    /* ── 인정받은 것 ── */
+    .rec { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .rec li {
+      font-size: 13px; line-height: 1.5; color: var(--fg-secondary);
+      background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px;
+      padding: 6px 12px;
+    }
+    .rec li b { color: var(--fg-accent); font-weight: 600; margin-right: 6px; }
+    .rec a { color: var(--fg); font-weight: 500; text-decoration: none; }
+    .rec a:hover { text-decoration: underline; }
+    .tl-note { font-size: 13.5px; color: var(--fg-secondary); margin-top: 14px; }
+    .tl-note b { color: var(--fg); font-weight: 600; }
+    .cert-more { margin-top: 14px; }
+    .cert-more summary { cursor: pointer; list-style: none; font-size: 13px; color: var(--fg-muted); }
+    .cert-more summary::-webkit-details-marker { display: none; }
+    .cert-more summary::before { content: "▸ "; }
+    .cert-more[open] summary::before { content: "▾ "; }
+    .cert-more .cert-grid { margin-top: 12px; }
+
     /* ── How I Work ── */
     .hw-lede { font-size: 15px; color: var(--fg-secondary); margin: -4px 0 16px; }
     .hw {
@@ -703,6 +722,11 @@
           <a href="tel:01072020235">010-7202-0235</a>
           <a href="mailto:munggo@gmail.com">munggo@gmail.com</a>
         </div>
+        <ul class="rec">
+          <li data-i18n="rec_1"><b>수상</b>한국관광공사 사장상 — 2026 관광데이터 활용 공모전 웹·앱 우수상(TripPing)</li>
+          <li data-i18n="rec_2"><b>발표</b>Couchbase APAC Partner Connect 2025(발리) — 버핏서울 도입 사례 · <a href="https://www.couchbase.com/content/case-study-high-tech/butfitSeoul-case-study" target="_blank" rel="noopener">케이스 스터디 🔗</a></li>
+          <li data-i18n="rec_3"><b>오픈소스</b><a href="https://github.com/munggo/antenna" target="_blank" rel="noopener">Antenna 🔗</a> — Mac의 AI 코딩 에이전트를 폰에서 이어 쓰기(iOS·Android)</li>
+        </ul>
       </div>
       <img src="./imgs/202306.jpg" alt="서문교" class="hd-photo">
     </header>
@@ -712,7 +736,7 @@
       <span class="band-label num" data-i18n="band_label">2025.07 — AI 전환점</span>
       <div class="band-grid">
         <div class="band-item" data-i18n="band_1"><b>0<i>→</i>4<small>개</small></b><span>혼자 출시한 앱 (iOS·Android)</span></div>
-        <div class="band-item" data-i18n="band_2"><b>3<small>개</small></b><span>새로 익힌 언어 — Swift · Kotlin · Rust</span></div>
+        <div class="band-item" data-i18n="band_2"><b>3<small>개</small></b><span>새로 익힌 언어 — Swift · Kotlin · Rust (Rust로 운영 서비스 6개)</span></div>
         <div class="band-item" data-i18n="band_3"><b>21<small>개</small></b><span>Claude Code 규칙을 표준화한 팀 저장소</span></div>
       </div>
     </section>
@@ -735,7 +759,7 @@
             <span class="ship-name"><b>Tando</b><span class="st st-live">Live</span></span>
             <span class="ship-desc" data-i18n="ship_tando_desc">턴제 탱크 포격 게임 · iOS</span>
             <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_tando_time"><b>7일</b><small>착수 → 출시</small></span></span>
-            <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_tando_impact">14개 언어 · Game Center 대전</span></span>
+            <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_tando_impact">14개 언어 · Game Center 대전 · 출시 3주 만에 1.8.0</span></span>
             <span class="chev" aria-hidden="true"></span>
           </summary>
           <div class="ship-more">
@@ -835,15 +859,15 @@
         <details class="ship">
           <summary class="ship-row">
             <span class="ship-name"><b>Antenna</b><span class="st st-live">Open source</span></span>
-            <span class="ship-desc" data-i18n="ship_ant_desc">Mac의 AI 코딩 에이전트 세션을 iPhone에서 이어 쓰는 앱</span>
+            <span class="ship-desc" data-i18n="ship_ant_desc">Mac의 AI 코딩 에이전트 세션을 폰(iOS·Android)에서 이어 쓰는 앱</span>
             <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_ant_time"><b>7일</b><small>첫 커밋 → 오픈소스 공개</small></span></span>
             <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_ant_impact">Apache 2.0 · 2026.11 공개</span></span>
             <span class="chev" aria-hidden="true"></span>
           </summary>
           <div class="ship-more">
-            <div class="ship-meta"><div class="project-stack">Swift (SwiftUI, SwiftTerm, WidgetKit), Node.js, tmux, APNs</div><a href="https://github.com/munggo/antenna" target="_blank" rel="noopener">github.com/munggo/antenna 🔗</a></div>
+            <div class="ship-meta"><div class="project-stack">Swift (SwiftUI, SwiftTerm, WidgetKit), Kotlin (Compose), Node.js, tmux, APNs</div><a href="https://github.com/munggo/antenna" target="_blank" rel="noopener">github.com/munggo/antenna 🔗</a></div>
             <ul class="project-desc">
-              <li data-i18n="p_ant1">맥에서 도는 Claude Code 등 AI 코딩 에이전트 세션을 아이폰에서 이어 쓰는 앱 — 오픈소스 공개(2026.11, Apache 2.0)</li>
+              <li data-i18n="p_ant1">맥에서 도는 Claude Code 등 AI 코딩 에이전트 세션을 아이폰·안드로이드에서 이어 쓰는 앱 — 오픈소스 공개(2026.11, Apache 2.0)</li>
               <li data-i18n="p_ant2">tmux 탭마다 채팅 화면(승인·질문 카드)과 터미널 화면, 맥·폰 어디서 쳐도 같은 세션</li>
               <li data-i18n="p_ant3">중계 서버 없이 맥 브리지와 직접 연결(기기별 토큰), 승인·질문·작업 완료 푸시 알림</li>
               <li data-i18n="p_ant4">오래 걸리는 일은 백그라운드 탭으로, 단축어로 폰에서 맥 AI에게 일 시키기, 구독 사용량 표시</li>
@@ -897,6 +921,15 @@
           <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_gk_impact">4개 지점 16대 운영 · 14개 지점 33대 확산 중</span></span>
           <span class="jump" aria-hidden="true">↓</span>
         </a>
+
+        <!-- MemoGuard (회사) — 아래 At Butfit Seoul 의 로컬 모델 파인튜닝으로 이동 -->
+        <a class="ship-row ship-link" href="#case-ft">
+          <span class="ship-name"><b>MemoGuard</b><span class="st st-live">Live</span><span class="st st-tag" data-i18n="ship_gk_badge">회사</span></span>
+          <span class="ship-desc" data-i18n="ship_mg_desc">회원 메모 판정 API · Laya 파인튜닝</span>
+          <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_mg_time"><b>2일</b><small>데이터 추출 → 운영 배포</small></span></span>
+          <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_mg_impact">실제 메모 3,000건 오탐 0</span></span>
+          <span class="jump" aria-hidden="true">↓</span>
+        </a>
       </div>
     </section>
 
@@ -910,7 +943,7 @@
         <details class="bs" id="case-ai">
           <summary class="bs-row">
             <span class="bs-title" data-i18n="bs_ai_title">AI 도입</span>
-            <span class="bs-sum" data-i18n="bs_ai_sum">Claude Code를 팀 표준으로 — 저장소 21개 규칙 표준화, 사내 MCP 서버 tool 34개</span>
+            <span class="bs-sum" data-i18n="bs_ai_sum">Claude Code를 팀 표준으로 — PM도 직접 만들어 PR 리뷰·배포까지, 저장소 21개 규칙 표준화, 사내 MCP 서버 tool 34개</span>
             <span class="chev" aria-hidden="true"></span>
           </summary>
           <div class="bs-more">
@@ -952,7 +985,7 @@
             </dl>
           </div>
         </details>
-        <details class="bs">
+        <details class="bs" id="case-ft">
           <summary class="bs-row">
             <span class="bs-title" data-i18n="bs_ft_title">로컬 모델 파인튜닝</span>
             <span class="bs-sum" data-i18n="bs_ft_sum">오픈 모델 Laya를 Apple Silicon에서 파인튜닝해 회원 메모 판정 API 운영 — 2일 만에 배포, 실제 메모 3,000건 오탐 0</span>
@@ -1024,17 +1057,38 @@
           </div>
         </details>
 
+        <!-- Rust 마이크로서비스 -->
+        <details class="bs" id="case-rust">
+          <summary class="bs-row">
+            <span class="bs-title" data-i18n="bs_ru_title">Rust 마이크로서비스</span>
+            <span class="bs-sum" data-i18n="bs_ru_sum">AI 도입 뒤 새로 익힌 Rust로 운영 서비스 6개 — 인증·메시징 3·이벤트 처리·러닝 데이터, 커밋 97% 직접</span>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="bs-more">
+            <dl class="deep-dive">
+              <dt data-i18n="bs_ru_t1">무엇을</dt>
+              <dd data-i18n="bs_ru_d1">Django 모놀리스에서 인증·메시지·푸시를 떼어 낸 운영 마이크로서비스 6개. Rust는 2025.07 AI 도입 뒤 새로 익힌 언어</dd>
+              <dt data-i18n="bs_ru_t2">서비스</dt>
+              <dd data-i18n="bs_ru_d2">인증 서버(운영 중) · SMS/LMS/알림톡 발송(기존 Python·Celery 시스템을 Rust로 재구축) · 이메일 발송(SES) · 푸시 발송(FCM) · SQS 이벤트로 DB 상태를 갱신하는 범용 워커 · 러닝 데이터 수집 API(실시간 GPS, 스플릿 계산, 오프라인 동기화)</dd>
+              <dt data-i18n="bs_ru_t3">구조</dt>
+              <dd data-i18n="bs_ru_d3">Axum·Tokio 비동기, SQS 메시지 큐 + Valkey, PostgreSQL(sqlx)</dd>
+              <dt data-i18n="bs_ru_t4">직접 한 몫</dt>
+              <dd data-i18n="bs_ru_d4">6개 저장소 커밋 491건 중 476건(97%)을 직접 작성</dd>
+            </dl>
+          </div>
+        </details>
+
         <!-- 성능·인프라 -->
         <details class="bs" id="case-perf">
           <summary class="bs-row">
             <span class="bs-title" data-i18n="bs_pf_title">성능·인프라</span>
-            <span class="bs-sum" data-i18n="bs_pf_sum">RDS → Aurora 무중단 전환, DB 부하 70% → 10%, 주요 API 응답 60~84%↓</span>
+            <span class="bs-sum" data-i18n="bs_pf_sum">RDS → Aurora 무중단 전환, DB 부하 70% → 10%, 주요 API 응답 60~84%↓, 외부 서비스 대체로 월 약 130만 원 절감</span>
             <span class="chev" aria-hidden="true"></span>
           </summary>
           <div class="bs-more">
             <p class="bs-meta" data-i18n="case_perf_period">버핏서울 · 2025 ~ 2026</p>
             <p class="case-sub" data-i18n="case_perf_sub">느린 API와 높은 DB 부하를 병목 순서대로 하나씩 해결</p>
-            <ul class="case-tags" data-i18n="case_perf_tags"><li>RDS → Aurora 무중단 전환 · 유실 0</li><li>DB 부하 70% → 10%</li><li>주요 API 응답 60~84%↓</li></ul>
+            <ul class="case-tags" data-i18n="case_perf_tags"><li>RDS → Aurora 무중단 전환 · 유실 0</li><li>DB 부하 70% → 10%</li><li>주요 API 응답 60~84%↓</li><li>외부 서비스 대체 월 약 130만 원 절감</li></ul>
             <div class="chart">
               <div class="chart-title" data-i18n="ch_title">Django 캐싱 전후 응답 시간</div>
               <div class="chart-caption" data-i18n="ch_caption">막대 전체 = 개선 전, 진한 부분 = 개선 후</div>
@@ -1051,6 +1105,8 @@
               <dd data-i18n="pf_d2">쿼리 분석·인덱스 최적화와 Couchbase 캐싱으로 DB 부하 70% → 10%</dd>
               <dt data-i18n="pf_t3">전환</dt>
               <dd data-i18n="pf_d3">RDS → Aurora: 전날 리허설 후 새벽 1시간 45분 만에 전환, 데이터 유실 0. APM 에이전트(ddtrace) 문제는 전환 전에 미리 해소</dd>
+              <dt data-i18n="pf_t4">내재화</dt>
+              <dd data-i18n="pf_d4">Sentry·Datadog을 대체하는 S3 로그 저장소(1분 집계·이상 점검 알림)와 React Native OTA 코드 푸시 서버(서버리스)를 직접 구축해 월 약 130만 원 절감</dd>
             </dl>
           </div>
         </details>
@@ -1089,10 +1145,11 @@
           <li><i style="background:var(--tl-2)"></i><span data-i18n="tl_2">2011.12 티몬 팀장</span></li>
           <li><i style="background:var(--tl-3)"></i><span data-i18n="tl_3">2015.06 포잉 VP</span></li>
           <li><i style="background:var(--tl-4)"></i><span data-i18n="tl_4">2019.04 CTO 2곳</span></li>
-          <li><i style="background:var(--tl-5)"></i><span data-i18n="tl_5">2021.11 데이터뱅크 VP</span></li>
+          <li><i style="background:var(--tl-5)"></i><span data-i18n="tl_5">2021.11 데이터뱅크 VP · AI 첨삭</span></li>
           <li><i style="background:var(--tl-6)"></i><span data-i18n="tl_6">2023.11 버핏서울 팀장</span></li>
           <li class="now"><i style="background:var(--tl-now)"></i><span data-i18n="tl_7">2025.07 AI 에이전트 도입 · 16개월</span></li>
         </ul>
+        <p class="tl-note" data-i18n="tl_note"><b>AI 제품은 2021년부터</b> — 데이터뱅크에서 TOEFL·IELTS 말하기·쓰기 AI 자동 첨삭 서비스 개발을 이끌었습니다(2021~2023).</p>
       </div>
 
       <details class="card fold">
@@ -1371,7 +1428,7 @@
         <span class="skill-label">AI</span>
         <span class="skill-items" data-i18n="skill_ai"><b>Claude Code · Claude API · MCP</b><br>Claude Code 팀 표준 도입(저장소 21개), Claude API 제품 기능·리서치 에이전트 운영, 로컬 오픈 모델(TTS·STT) 운용, 오픈 모델 Laya 파인튜닝(PyTorch MPS)·운영, 앱 4개 1인 출시</span>
         <span class="skill-label">Language</span>
-        <span class="skill-items">Python, PHP, JavaScript, Swift, Kotlin, Rust, C</span>
+        <span class="skill-items">Python, PHP, JavaScript, TypeScript, Swift, Kotlin, Rust, C</span>
         <span class="skill-label">Database</span>
         <span class="skill-items">MySQL, PostgreSQL, MongoDB, Couchbase, Redis, Elasticsearch</span>
         <span class="skill-label">Infra</span>
@@ -1394,6 +1451,10 @@
           <div class="cert-issuer">Redhat</div>
           <div class="cert-date">2006.02</div>
         </div>
+      </div>
+      <details class="cert-more">
+        <summary data-i18n="cert_more">그 밖의 자격증 2개</summary>
+        <div class="cert-grid">
         <div>
           <div class="cert-name" data-i18n="cert2_name">정보처리기능사</div>
           <div class="cert-issuer" data-i18n="cert2_issuer">한국산업인력공단</div>
@@ -1404,7 +1465,8 @@
           <div class="cert-issuer" data-i18n="cert3_issuer">대한상공회의소</div>
           <div class="cert-date">1999.04</div>
         </div>
-      </div>
+        </div>
+      </details>
     </section>
 
     <!-- ====== 푸터 ====== -->
@@ -1421,11 +1483,14 @@
         name: 'Munkyo Seo <span class="hd-name-en">/ 서문교</span>',
         title: 'Software engineer, 20+ years · DX Dev Team Lead at Butfit Seoul',
         summary: 'I’ve been working with AI agents since July 2025. Twenty years of architecture and operations experience is what makes that speed something you can trust.',
+        rec_1: '<b>Award</b>KTO President’s Award — Excellence Award, Web/App track, 2026 Tourism Data Contest (TripPing)',
+        rec_2: '<b>Talk</b>Couchbase APAC Partner Connect 2025 (Bali) — Butfit Seoul adoption story · <a href="https://www.couchbase.com/content/case-study-high-tech/butfitSeoul-case-study" target="_blank" rel="noopener">case study 🔗</a>',
+        rec_3: '<b>Open source</b><a href="https://github.com/munggo/antenna" target="_blank" rel="noopener">Antenna 🔗</a> — run your Mac’s AI coding agents from your phone (iOS · Android)',
 
         // 전환점 띠
         band_label: '2025.07 — The AI turning point',
         band_1: '<b>0<i>→</i>4</b><span>apps shipped solo (iOS · Android)</span>',
-        band_2: '<b>3</b><span>new languages picked up — Swift · Kotlin · Rust</span>',
+        band_2: '<b>3</b><span>new languages picked up — Swift · Kotlin · Rust (6 production services in Rust)</span>',
         band_3: '<b>21</b><span>team repos standardized on Claude Code rules</span>',
 
         // Shipped
@@ -1435,7 +1500,7 @@
         ship_h_impact: 'Impact',
         ship_tando_desc: 'Turn-based tank artillery game · iOS',
         ship_tando_time: '<b>7 days</b><small>start → launch</small>',
-        ship_tando_impact: '14 languages · Game Center matches',
+        ship_tando_impact: '14 languages · Game Center matches · v1.8.0 within 3 weeks of launch',
         ship_blinq_status: 'Ended 2026.11',
         ship_blinq_desc: 'Secret crush matching app · iOS & Android',
         ship_blinq_time: '<b>51 days</b><small>first commit → launch</small>',
@@ -1446,7 +1511,7 @@
         ship_party_desc: 'Party card game · iOS',
         ship_party_time: '<b>39 days</b><small>first commit → launch</small>',
         ship_party_impact: '16 languages · 697 questions',
-        ship_ant_desc: 'Continue your Mac’s AI coding agent sessions on iPhone',
+        ship_ant_desc: 'Continue your Mac’s AI coding agent sessions on your phone (iOS · Android)',
         ship_ant_time: '<b>7 days</b><small>first commit → open-sourced</small>',
         ship_ant_impact: 'Apache 2.0 · released Nov 2026',
         ship_mochi_desc: 'Free everyday tools site, no sign-up · Web',
@@ -1457,6 +1522,9 @@
         ship_gil_time: '<b>7 days</b><small>first commit → contest submission</small>',
         ship_gil_impact: '1,553 landmark stories · 819 pet-access notes',
         ship_gk_badge: 'Work',
+        ship_mg_desc: 'Member-memo moderation API · fine-tuned Laya',
+        ship_mg_time: '<b>2 days</b><small>data export → production</small>',
+        ship_mg_impact: '0 false positives on 3,000 real memos',
         ship_gk_desc: 'In-house IoT access control · Butfit Seoul',
         ship_gk_time: '<b>2026.02 ~</b><small>started → in production</small>',
         ship_gk_impact: 'Live at 4 branches (16 units) · rolling out to 33 units at 14 branches',
@@ -1464,7 +1532,7 @@
         // At Butfit Seoul
         bs_intro: 'DX Dev Team Lead · leading 6 engineers · 2023.11 ~ Present',
         bs_ai_title: 'AI adoption',
-        bs_ai_sum: 'Made Claude Code the team standard — rules standardized across 21 repos, in-house MCP server with 34 tools',
+        bs_ai_sum: 'Made Claude Code the team standard — PMs now build too, through PR review and deploy; rules standardized across 21 repos, in-house MCP server with 34 tools',
         bs_ft_title: 'Local model fine-tuning',
         bs_ft_sum: 'Fine-tuned the open model Laya on Apple Silicon to run a member-memo moderation API — shipped in 2 days, 0 false positives on 3,000 real memos',
         bs_ft_t1: 'What',
@@ -1483,7 +1551,17 @@
         bs_rs_sum: 'Built on 412 analyzed tech-support requests; investigates only, through a read-only DB account; 424 unit tests',
         bs_gk_sum: 'In-house IoT access control (hardware, firmware, server) — 16 units live at 4 branches, rolling out to 33 units at 14 branches',
         bs_pf_title: 'Performance & infra',
-        bs_pf_sum: 'Zero-downtime RDS → Aurora, DB load 70% → 10%, key API latency down 60–84%',
+        bs_pf_sum: 'Zero-downtime RDS → Aurora, DB load 70% → 10%, key API latency down 60–84%, about ₩1.3M/month saved by replacing external services',
+        bs_ru_title: 'Rust microservices',
+        bs_ru_sum: 'Six production services in Rust, a language I picked up after adopting AI — auth, 3 messaging, event processing, running data; 97% of commits mine',
+        bs_ru_t1: 'What',
+        bs_ru_t2: 'Services',
+        bs_ru_t3: 'Stack',
+        bs_ru_t4: 'My share',
+        bs_ru_d1: 'Six production microservices carved out of the Django monolith for auth, messaging and push. Rust is a language I picked up after adopting AI agents in July 2025',
+        bs_ru_d2: 'Auth server (in production) · SMS/LMS/KakaoTalk messaging (rebuilt in Rust from a Python/Celery system) · email (SES) · push (FCM) · a general worker that updates DB state from SQS events · a running-data API (real-time GPS, split calculation, offline sync)',
+        bs_ru_d3: 'Async Axum and Tokio, SQS queues + Valkey, PostgreSQL (sqlx)',
+        bs_ru_d4: 'Wrote 476 of 491 commits (97%) across the six repos',
         see_case: 'See case',
         case_gk_period: 'Butfit Seoul · 2026.02 ~ Present',
         case_gk_sub: 'In-house access control replacing third-party devices — hardware, firmware, server, and operations, designed and built myself',
@@ -1507,7 +1585,7 @@
         gk_d6: 'Replacing 33 BioStar units 1:1 — parts BOM and budget, procurement, standardized 3D-printed cases, a build manual, and a branch cutover checklist; 5 units replaced as of Nov 2026',
         case_perf_period: 'Butfit Seoul · 2025 ~ 2026',
         case_perf_sub: 'Worked through slow APIs and high DB load, one bottleneck at a time',
-        case_perf_tags: '<li>Zero-downtime RDS → Aurora · no data loss</li><li>DB load 70% → 10%</li><li>Key API latency −60–84%</li>',
+        case_perf_tags: '<li>Zero-downtime RDS → Aurora · no data loss</li><li>DB load 70% → 10%</li><li>Key API latency −60–84%</li><li>~₩1.3M/month saved replacing external services</li>',
         ch_title: 'Response time before/after Django caching',
         ch_caption: 'Full bar = before, dark part = after',
         ch_1: 'Place',
@@ -1521,6 +1599,8 @@
         pf_d2: 'Query analysis, index optimization, and Couchbase caching took DB load from 70% to 10%',
         pf_t3: 'Migration',
         pf_d3: 'RDS → Aurora: rehearsed the day before, then cut over in 1h 45m overnight with no data loss. APM agent (ddtrace) issues were resolved ahead of the cutover',
+        pf_t4: 'In-house',
+        pf_d4: 'Built an S3 log store (1-minute rollups, anomaly alerts) to replace Sentry and Datadog, and a serverless React Native OTA code-push server — about ₩1.3M/month saved',
         case_ai_period: 'Butfit Seoul · Personal · 2025.07 ~ Present',
         case_ai_sub: 'Took Claude Code from a personal tool to a team standard and into product features — designing verification in step with the speed agents bring',
         case_ai_tags: '<li>Standardized 21 team repos</li><li>In-house MCP server · 34 tools</li><li>Claude API product features</li><li>Local models for TTS/STT</li>',
@@ -1568,9 +1648,10 @@
         tl_2: '2011.12 Team Lead, TMON',
         tl_3: '2015.06 VP, Poing',
         tl_4: '2019.04 CTO at 2 companies',
-        tl_5: '2021.11 VP, Databank',
+        tl_5: '2021.11 VP, Databank · AI scoring',
         tl_6: '2023.11 Team Lead, Butfit Seoul',
         tl_7: '2025.07 Working with AI agents · 16 months',
+        tl_note: '<b>Building AI products since 2021</b> — led development of AI-powered automated feedback for TOEFL/IELTS Speaking and Writing at Databank (2021–2023).',
         fold_career: 'Full career (12 companies)',
 
         // Skills
@@ -1666,7 +1747,7 @@
         p_tando3: 'Game Center online matches and nearby multiplayer for 2–8 devices (only commands are exchanged; every device runs the same simulation)',
         p_tando4: '7 tanks, a story mode of 64 stages across 8 countries, with a boss battle in each country',
         p_tando5: '14 languages, free with no ads',
-        p_ant1: 'iPhone app for picking up AI coding agent sessions (such as Claude Code) running on a Mac — open source (Nov 2026, Apache 2.0)',
+        p_ant1: 'iPhone and Android app for picking up AI coding agent sessions (such as Claude Code) running on a Mac — open source (Nov 2026, Apache 2.0)',
         p_ant2: 'Per tmux tab, a chat view (approval and question cards) and a terminal view; type on the Mac or the phone, same session',
         p_ant3: 'Connects straight to a bridge on the Mac with no relay server (per-device tokens); push notifications for approvals, questions, and finished work',
         p_ant4: 'Long jobs move to background tabs, Shortcuts send work to the Mac AI from the phone, subscription usage at a glance',
@@ -1720,6 +1801,7 @@
         cert2_issuer: 'HRD Korea',
         cert3_name: 'Information Equipment Operation Technician',
         cert3_issuer: 'Korea Chamber of Commerce',
+        cert_more: '2 more certifications',
       }
     };
 
