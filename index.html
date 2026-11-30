@@ -357,41 +357,31 @@
     .deep-dive dd { color: var(--fg-secondary); }
 
     /* ── How I Work ── */
-    .hw-card { padding: 24px; }
+    .hw-lede { font-size: 15px; color: var(--fg-secondary); margin: -4px 0 16px; }
     .hw {
       display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 28px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
       list-style: none;
+      counter-reset: hw;
     }
     .hw li {
-      position: relative;
-      background: var(--bg);
+      counter-increment: hw;
+      background: var(--bg-alt);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 12px;
-      line-height: 1.45;
+      border-radius: 12px;
+      padding: 18px 20px;
+      line-height: 1.6;
     }
-    .hw li b { display: block; font-size: 14px; font-weight: 600; word-break: keep-all; margin-bottom: 2px; }
-    .hw li span { display: block; font-size: 12px; color: var(--fg-secondary); margin-top: 8px; word-break: keep-all; }
-    .hw li span i { display: block; font-style: normal; font-size: 11px; font-weight: 600; color: var(--fg-muted); margin-bottom: 1px; }
-    .hw li span.hw-ai i { color: var(--fg-accent); }
-    .hw li + li::before {
-      content: "→";
-      position: absolute;
-      left: -21px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--fg-muted);
-      font-size: 14px;
+    .hw li b { display: block; font-size: 15px; font-weight: 600; margin-bottom: 6px; word-break: keep-all; }
+    .hw li b::before {
+      content: "0" counter(hw);
+      font-family: 'IBM Plex Mono', ui-monospace, monospace;
+      font-size: 12px; font-weight: 600; color: var(--fg-accent);
+      margin-right: 8px;
     }
-    .hw-note {
-      font-size: 14px;
-      color: var(--fg-secondary);
-      margin-top: 20px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border-light);
-    }
+    .hw li span { display: block; font-size: 13.5px; color: var(--fg-secondary); word-break: keep-all; }
+    .hw li a { color: var(--fg-accent); text-decoration: none; font-weight: 600; white-space: nowrap; }
 
     /* ── Career ── */
     .tl-bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; }
@@ -618,7 +608,7 @@
       .band-item span { color: var(--fg-secondary); }
       .section { margin-bottom: 24px; }
       .sec-title, .ship-row, .bs-row, .fold > summary { break-after: avoid; }
-      .ship-meta, .project-desc li, .flow, .chart, .deep-dive dd, .cp, .career-compact, .project-item, .hw-card, .band { break-inside: avoid; }
+      .ship-meta, .project-desc li, .flow, .chart, .deep-dive dd, .cp, .career-compact, .project-item, .hw li, .band { break-inside: avoid; }
       .tl-bar span, .tl-legend i, .bar-track, .bar-fill, .st-live::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .fold-body { padding: 16px 0 0; border-top: none; }
       .card { border-left: 0; border-right: 0; border-radius: 0; }
@@ -627,7 +617,6 @@
       .ship-more { padding: 0 0 12px 134px; }
       .bs-row { grid-template-columns: 120px minmax(0, 1fr) 0; column-gap: 14px; padding: 10px 0; }
       .bs-more { padding: 0 0 14px 134px; }
-      .hw-card { padding: 16px 0; }
       .fold > summary { padding: 0 0 4px; font-weight: 700; }
     }
 
@@ -676,12 +665,8 @@
       .bs-row > .chev { grid-column: 2; grid-row: 1; }
       .bs-sum { grid-column: 1 / -1; grid-row: 2; }
       .bs-more { padding: 0 16px 18px; }
-
-      .hw-card { padding: 18px 16px; }
-      .hw { grid-template-columns: 1fr; gap: 22px; }
-      .hw li { padding: 12px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
-      .hw li b { grid-column: 1 / -1; }
-      .hw li + li::before { content: "↓"; left: 50%; top: -20px; transform: translateX(-50%); }
+      .hw { grid-template-columns: 1fr; }
+      .hw li { padding: 16px; }
 
       .tl-legend { flex-direction: column; gap: 4px; }
       .fold > summary { padding: 14px 16px; }
@@ -1056,16 +1041,13 @@
     <!-- ====== How I Work ====== -->
     <section class="section">
       <h2 class="sec-title">How I Work</h2>
-      <div class="card hw-card">
+      <p class="hw-lede" data-i18n="hw_lede">모든 단계를 AI와 함께 — 결정과 승인은 사람이.</p>
         <ol class="hw">
-          <li data-i18n="hw_1"><b>문제 정의</b><span class="hw-ai"><i>AI</i>자료·사례 조사</span><span class="hw-me"><i>사람</i>무엇을 왜 만들지 결정</span></li>
-          <li data-i18n="hw_2"><b>설계</b><span class="hw-ai"><i>AI</i>대안 비교·초안</span><span class="hw-me"><i>사람</i>구조와 트레이드오프 결정</span></li>
-          <li data-i18n="hw_3"><b>구현</b><span class="hw-ai"><i>AI</i>코드 작성</span><span class="hw-me"><i>사람</i>코드 리뷰·방향 수정</span></li>
-          <li data-i18n="hw_4"><b>테스트·검증</b><span class="hw-ai"><i>AI</i>테스트 작성·실행</span><span class="hw-me"><i>사람</i>검증 기준·최종 확인</span></li>
-          <li data-i18n="hw_5"><b>배포·모니터링</b><span class="hw-ai"><i>AI</i>배포 자동화·로그 분석</span><span class="hw-me"><i>사람</i>출시 승인·장애 판단</span></li>
+          <li data-i18n="hw_1"><b>노트북을 덮어도 계속</b><span>Mac의 Claude Code·pi 세션이 계속 일하고, 자리를 비우면 폰에서 승인·질문에 답하고 새 일을 맡깁니다. 이를 위해 <a href="https://github.com/munggo/antenna" target="_blank" rel="noopener">Antenna 🔗</a>를 만들어 오픈소스로 공개했습니다(iOS·Android).</span></li>
+          <li data-i18n="hw_2"><b>여러 에이전트를 동시에</b><span>tmux 탭마다 다른 일을 맡기고, 긴 작업은 백그라운드 탭으로 보냅니다. 끝나거나 승인이 필요하면 폰으로 알림이 오고, 자기 전에 맡긴 일은 아침에 결과를 확인합니다.</span></li>
+          <li data-i18n="hw_3"><b>정해진 시간에 혼자 도는 에이전트</b><span>클라우드 예약 작업과 launchd로 평일 아침 브리핑(메일·일정 요약), 세금 일정 알림, 공모전 소식 확인을 사람 손 없이 돌립니다.</span></li>
+          <li data-i18n="hw_4"><b>규칙과 승인은 장치로</b><span>일하는 규칙은 문서(CLAUDE.md·가이드)로 관리합니다 — 팀 저장소 21개도 같은 방식. 메시지 보내기·병합·삭제·sudo는 폰 승인 없이는 실행되지 않게 hook으로 막고, 비밀번호는 에이전트가 보지 못하게 사람이 직접 입력합니다.</span></li>
         </ol>
-        <p class="hw-note" data-i18n="hw_note">모든 단계를 AI와 함께 하고, 결정과 최종 확인은 사람이 합니다. 에이전트가 빠른 만큼 검증 장치(test·guardrail)를 먼저 만듭니다.</p>
-      </div>
     </section>
 
     <!-- ====== Career ====== -->
@@ -1546,12 +1528,11 @@
         tp_d3: 'Twice-daily pipeline completed every stage from Sep 10 to Sep 30, incremental patches 69MB → 68–658KB per release, won the Excellence Award in the Web/App Dev track of the 2026 Tourism Data Contest',
 
         // How I Work
-        hw_1: '<b>Define the problem</b><span class="hw-ai"><i>AI</i>Research & prior art</span><span class="hw-me"><i>Human</i>Decide what to build and why</span>',
-        hw_2: '<b>Design</b><span class="hw-ai"><i>AI</i>Options & first drafts</span><span class="hw-me"><i>Human</i>Architecture & trade-offs</span>',
-        hw_3: '<b>Build</b><span class="hw-ai"><i>AI</i>Writes the code</span><span class="hw-me"><i>Human</i>Code review & course-correct</span>',
-        hw_4: '<b>Test & verify</b><span class="hw-ai"><i>AI</i>Writes & runs tests</span><span class="hw-me"><i>Human</i>Sets the bar, final check</span>',
-        hw_5: '<b>Deploy & monitor</b><span class="hw-ai"><i>AI</i>Deploy automation, log analysis</span><span class="hw-me"><i>Human</i>Release go/no-go, incident calls</span>',
-        hw_note: 'AI works alongside me at every stage; decisions and final sign-off stay with a human. Because agents move fast, I build the safety nets — tests and guardrails — first.',
+        hw_lede: 'AI at every stage — decisions and approvals stay human.',
+        hw_1: '<b>Keeps going with the laptop closed</b><span>Claude Code and pi sessions keep running on my Mac; when I step away, I answer approvals and questions and hand off new work from my phone. I built <a href="https://github.com/munggo/antenna" target="_blank" rel="noopener">Antenna 🔗</a> for this and open-sourced it (iOS · Android).</span>',
+        hw_2: '<b>Many agents in parallel</b><span>Each tmux tab runs a different job, and long tasks go to background tabs. My phone pings me when one finishes or needs approval — I hand work off before bed and review it in the morning.</span>',
+        hw_3: '<b>Agents on a schedule</b><span>Cloud scheduled tasks and launchd run a weekday morning brief (mail and calendar summary), tax-deadline reminders and contest-news checks with no one at the keyboard.</span>',
+        hw_4: '<b>Rules and approvals enforced by tooling</b><span>Working rules live in docs (CLAUDE.md and guides) — the same setup across 21 team repos. Hooks block sending messages, merging, deleting and sudo without approval from my phone, and passwords are typed by a human so the agent never sees them.</span>',
 
         // Career
         tl_1: '2002.04 First dev job',
