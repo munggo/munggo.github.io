@@ -149,6 +149,23 @@
       background: var(--border-light);
     }
 
+    /* ── 주요 경력 ── */
+    .kc { list-style: none; }
+    .kc-row {
+      display: grid;
+      grid-template-columns: 170px 128px 130px minmax(0, 1fr);
+      column-gap: 20px;
+      align-items: baseline;
+      padding: 12px 20px;
+    }
+    .kc-row + .kc-row { border-top: 1px solid var(--border-light); }
+    .kc-name { font-size: 15px; font-weight: 700; }
+    .kc-time { font-family: var(--mono); font-size: 12.5px; color: var(--fg-muted); white-space: nowrap; }
+    .kc-do { display: contents; font-size: 14px; }
+    .kc-role { font-weight: 500; }
+    .kc-what { color: var(--fg-secondary); word-break: keep-all; }
+    .kc-all { font-size: 13px; margin-top: 10px; text-align: right; }
+
     /* ── 전환점 띠 ── */
     .band {
       background: var(--band);
@@ -627,7 +644,7 @@
       .band-item b small { font-size: 15px; }
       .band-item span { color: var(--fg-secondary); }
       .section { margin-bottom: 24px; }
-      .sec-title, .ship-row, .bs-row, .fold > summary { break-after: avoid; }
+      .sec-title, .sec-sub, .ship-row, .bs-row, .fold > summary { break-after: avoid; }
       .ship-meta, .project-desc li, .flow, .chart, .deep-dive dd, .cp, .career-compact, .project-item, .hw li, .band { break-inside: avoid; }
       .tl-bar span, .tl-legend i, .bar-track, .bar-fill, .st-live::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .fold-body { padding: 16px 0 0; border-top: none; }
@@ -637,6 +654,10 @@
       .ship-more { padding: 0 0 12px 134px; }
       .bs-row { grid-template-columns: 120px minmax(0, 1fr) 0; column-gap: 14px; padding: 10px 0; }
       .bs-more { padding: 0 0 14px 134px; }
+      .kc-row { grid-template-columns: 142px 112px 118px minmax(0, 1fr); column-gap: 12px; padding: 6px 0; break-inside: avoid; }
+      .kc-name { font-size: 13.5px; }
+      .kc-time { font-size: 11.5px; }
+      .kc-do { font-size: 12.5px; }
       .fold > summary { padding: 0 0 4px; font-weight: 700; }
     }
 
@@ -657,6 +678,10 @@
       .band-item { padding-top: 16px; }
       .band-item b { font-size: 36px; }
       .band-item span { margin-top: 6px; }
+
+      .kc-row { grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 12px 16px; }
+      .kc-do { display: block; grid-column: 1 / -1; line-height: 1.6; }
+      .kc-role::after { content: " · "; color: var(--fg-muted); }
 
       .ship-head { display: none; }
       .ship-row {
@@ -731,6 +756,19 @@
       </div>
       <img src="./imgs/202306.jpg" alt="서문교" class="hd-photo">
     </header>
+
+    <!-- ====== 주요 경력 (기간·직책은 아래 Career 와 같은 값) ====== -->
+    <section class="section">
+      <h2 class="sec-title" data-i18n="kc_title">주요 경력</h2>
+      <ul class="card kc">
+        <li class="kc-row"><span class="kc-name" data-i18n="kc1_name">버핏서울</span><span class="kc-time" data-i18n="c1_period">2023.11 ~ 현재</span><span class="kc-do"><span class="kc-role" data-i18n="c1_role">DX개발팀 팀장</span><span class="kc-what" data-i18n="kc1_what">20+ 서비스 아키텍처 설계 및 운영</span></span></li>
+        <li class="kc-row"><span class="kc-name" data-i18n="kc2_name">데이터뱅크</span><span class="kc-time">2021.11 ~ 2023.10</span><span class="kc-do"><span class="kc-role">VP of Engineering</span><span class="kc-what" data-i18n="kc2_what">TOEFL·IELTS 말하기·쓰기 AI 자동 첨삭 서비스</span></span></li>
+        <li class="kc-row"><span class="kc-name" data-i18n="kc3_name">에이치엠인터내셔널</span><span class="kc-time">2020.12 ~ 2021.09</span><span class="kc-do"><span class="kc-role" data-i18n="c3_role">본부장, CTO</span><span class="kc-what" data-i18n="kc3_what">K-POP 글로벌 커머스 ktown4u.com 차세대 플랫폼 설계</span></span></li>
+        <li class="kc-row"><span class="kc-name" data-i18n="kc4_name">티몬</span><span class="kc-time">2011.12 ~ 2014.10</span><span class="kc-do"><span class="kc-role" data-i18n="c7_role">팀장</span><span class="kc-what" data-i18n="kc4_what">레거시 모놀리스 구조개선, Tmon API Server</span></span></li>
+        <li class="kc-row"><span class="kc-name" data-i18n="kc5_name">네오플</span><span class="kc-time">2007.01 ~ 2009.06</span><span class="kc-do"><span class="kc-role" data-i18n="c9_role">선임연구원</span><span class="kc-what" data-i18n="kc5_what">던전앤파이터 일본(아라드전기) 홈페이지</span></span></li>
+      </ul>
+      <p class="kc-all no-print"><a href="#career-all" data-i18n="kc_all">전체 경력 12곳 보기 ↓</a></p>
+    </section>
 
     <!-- ====== 전환점 띠 ====== -->
     <section class="band">
@@ -1187,7 +1225,7 @@
         <p class="tl-note" data-i18n="tl_note"><b>AI 제품은 2021년부터</b> — 데이터뱅크에서 TOEFL·IELTS 말하기·쓰기 AI 자동 첨삭 서비스 개발을 이끌었습니다(2021~2023).</p>
       </div>
 
-      <details class="card fold">
+      <details class="card fold" id="career-all">
         <summary><span data-i18n="fold_career">전체 경력 보기 (12곳)</span><span class="chev" aria-hidden="true"></span></summary>
         <div class="fold-body">
           <!-- 1. 버핏서울 -->
@@ -1521,6 +1559,20 @@
         summary: 'I design and run the foundations that keep services stable: infrastructure, Rust services, and a safe environment for AI agents to work in. Since July 2025 I have also shipped 6 apps solo, working with AI agents.',
         rec_1: '<b>Award</b>KTO President’s Award — Excellence Award, Web/App track, 2026 Tourism Data Contest (TripPing)',
         rec_2: '<b>Talk</b>Couchbase APAC Partner Connect 2025 (Bali) — Butfit Seoul adoption story · <a href="https://www.couchbase.com/content/case-study-high-tech/butfitSeoul-case-study" target="_blank" rel="noopener">case study 🔗</a>',
+
+        // 주요 경력
+        kc_title: 'Career highlights',
+        kc1_name: 'Butfit Seoul',
+        kc1_what: 'Designing architecture for 20+ services',
+        kc2_name: 'Databank',
+        kc2_what: 'AI auto-grading for TOEFL/IELTS Speaking & Writing',
+        kc3_name: 'HM International',
+        kc3_what: 'ktown4u.com next-gen platform design (K-POP commerce)',
+        kc4_name: 'TMON (Ticket Monster)',
+        kc4_what: 'Legacy monolith restructuring, Tmon API Server',
+        kc5_name: 'Neople',
+        kc5_what: 'Dungeon & Fighter Japan (Arad Denki) website',
+        kc_all: 'See all 12 companies ↓',
 
         // 전환점 띠
         band_label: '2025.07 — The AI turning point',
