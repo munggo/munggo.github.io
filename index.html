@@ -83,7 +83,7 @@
     summary { list-style: none; cursor: pointer; }
     summary::-webkit-details-marker { display: none; }
     summary:focus-visible { outline: 2px solid var(--fg-accent); outline-offset: -2px; }
-    .chev { color: var(--fg-muted); font-size: 12px; line-height: 1; justify-self: end; align-self: center; }
+    .chev { color: var(--fg-muted); font-size: 12.5px; line-height: 1; justify-self: end; align-self: center; }
     .chev::before { content: "▾"; display: inline-block; transition: transform 0.2s; }
     details[open] > summary .chev::before { transform: rotate(180deg); }
 
@@ -136,7 +136,7 @@
       flex-wrap: wrap;
       gap: 6px 20px;
       margin-top: 16px;
-      font-size: 13px;
+      font-size: 14px;
     }
     .hd-contact a { color: var(--fg-muted); }
     .hd-contact a:hover { color: var(--fg-accent); }
@@ -215,6 +215,7 @@
       line-height: 1.55;
       word-break: keep-all;
     }
+    .band-item em { display: block; font-style: normal; font-size: 13px; color: rgba(255, 255, 255, 0.78); margin-top: 4px; }
 
     /* ── 섹션 ── */
     .section { margin-bottom: 56px; scroll-margin-top: 24px; }
@@ -230,7 +231,7 @@
     /* ── Shipped 표 ── */
     .ship-row {
       display: grid;
-      grid-template-columns: 180px minmax(0, 1.2fr) 132px minmax(0, 1fr) 16px;
+      grid-template-columns: 200px minmax(0, 1.2fr) 132px minmax(0, 1fr) 16px;
       grid-template-areas: "name desc time impact chev";
       column-gap: 20px;
       align-items: baseline;
@@ -242,11 +243,11 @@
       border-bottom: 1px solid var(--border);
       padding-top: 10px;
       padding-bottom: 10px;
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 600;
       color: var(--fg-muted);
     }
-    .ship-head > span { font-size: 12px; font-weight: 600; color: var(--fg-muted); }
+    .ship-head > span { font-size: 12.5px; font-weight: 600; color: var(--fg-muted); }
     .ship, .ship-link { border-top: 1px solid var(--border-light); }
     .ship-head + .ship { border-top: none; }
     summary.ship-row:hover, a.ship-row:hover { background: var(--bg-hover); text-decoration: none; }
@@ -255,32 +256,32 @@
     .ship-desc { grid-area: desc; font-size: 14px; color: var(--fg); word-break: keep-all; }
     .ship-time { grid-area: time; }
     .ship-time b { display: block; font-family: var(--mono); font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
-    .ship-time small { display: block; font-size: 11.5px; color: var(--fg-muted); line-height: 1.45; }
-    .ship-impact { grid-area: impact; font-size: 13.5px; color: var(--fg-secondary); word-break: keep-all; }
+    .ship-time small { display: block; font-size: 12.5px; color: var(--fg-muted); line-height: 1.45; word-break: keep-all; }
+    .ship-impact { grid-area: impact; font-size: 14px; color: var(--fg-secondary); word-break: keep-all; }
     .ship-impact b { font-weight: 600; color: var(--fg); }
     .ship-k { display: none; }
     .ship-row > .chev, .ship-row > .jump { grid-area: chev; }
     .jump { color: var(--fg-muted); font-size: 13px; justify-self: end; }
-    .ship-more { padding: 0 20px 20px 220px; }
+    .ship-more { padding: 0 20px 20px 240px; }
     .ship-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; margin-bottom: 6px; }
     .ship-meta .project-stack { margin: 0; }
-    .ship-meta a { font-size: 12.5px; }
-    .ship-more .project-desc { font-size: 13.5px; }
+    .ship-meta a { font-size: 13px; }
+    .ship-more .project-desc { font-size: 14px; }
     .ship-more .project-desc li { word-break: keep-all; }
     .ship-case { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--border); }
 
     /* 상태 배지 */
     .st {
       display: inline-flex;
-      align-items: center;
+      align-items: baseline;
       gap: 5px;
-      font-size: 11.5px;
+      font-size: 12.5px;
       font-weight: 500;
       color: var(--fg-muted);
       white-space: nowrap;
     }
     .st-live { color: var(--live); }
-    .st-live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+    .st-live::before { content: ""; align-self: center; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
     .st-end { font-family: var(--mono); }
     .st-tag { border: 1px solid var(--border); border-radius: 4px; padding: 0 6px; line-height: 1.6; }
 
@@ -297,20 +298,20 @@
     .bs-title { font-size: 15px; font-weight: 700; }
     .bs-sum { font-size: 14px; color: var(--fg-secondary); word-break: keep-all; }
     .bs-more { padding: 0 20px 22px 200px; }
-    .bs-meta { font-family: var(--mono); font-size: 12px; color: var(--fg-muted); margin-bottom: 6px; }
+    .bs-meta { font-family: var(--mono); font-size: 12.5px; color: var(--fg-muted); margin-bottom: 6px; }
     .bs { scroll-margin-top: 24px; }
 
-    .case-sub { font-size: 13.5px; color: var(--fg-secondary); margin: 0 0 10px; }
+    .case-sub { font-size: 14px; color: var(--fg-secondary); margin: 0 0 10px; }
     .case-tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; }
     .case-tags li {
-      font-size: 12px;
+      font-size: 13px;
       color: var(--fg-secondary);
       background: var(--bg);
       border: 1px solid var(--border-light);
       border-radius: 6px;
       padding: 1px 8px;
     }
-    .case-link { font-size: 12px; margin-left: 6px; white-space: nowrap; }
+    .case-link { font-size: 13px; margin-left: 6px; white-space: nowrap; }
 
     /* ── 흐름도 ── */
     .flow {
@@ -326,11 +327,11 @@
       border: 1px solid var(--border-light);
       border-radius: 8px;
       padding: 10px 12px;
-      font-size: 12px;
+      font-size: 13px;
       color: var(--fg-muted);
       line-height: 1.5;
     }
-    .flow li b { display: block; font-size: 13px; font-weight: 600; color: var(--fg); }
+    .flow li b { display: block; font-size: 14px; font-weight: 600; color: var(--fg); }
     .flow li + li::before {
       content: "→";
       position: absolute;
@@ -339,25 +340,25 @@
       transform: translateY(-50%);
       color: var(--fg-muted);
     }
-    .flow-note { font-size: 12px; color: var(--fg-muted); margin-top: 8px; }
+    .flow-note { font-size: 13px; color: var(--fg-muted); margin-top: 8px; }
 
     /* ── 전후 비교 막대 ── */
     .chart { background: var(--bg); border: 1px solid var(--border-light); border-radius: 8px; padding: 12px 16px; margin-top: 12px; }
-    .chart-title { font-size: 12.5px; font-weight: 600; color: var(--fg); }
-    .chart-caption { font-size: 11px; color: var(--fg-muted); margin-bottom: 8px; }
+    .chart-title { font-size: 14px; font-weight: 600; color: var(--fg); }
+    .chart-caption { font-size: 12.5px; color: var(--fg-muted); margin-bottom: 8px; }
     .bar-row {
       display: grid;
-      grid-template-columns: 112px 1fr 96px 40px;
+      grid-template-columns: 124px 1fr 100px 40px;
       align-items: center;
       gap: 10px;
-      font-size: 12px;
+      font-size: 13px;
       padding: 3px 0;
     }
     .bar-label { color: var(--fg-secondary); }
     .bar-track { height: 8px; background: var(--border); border-radius: 0 4px 4px 0; }
     .bar-fill { display: block; height: 100%; background: var(--fg-secondary); border-radius: 0 4px 4px 0; }
-    .bar-value { color: var(--fg-secondary); text-align: right; font-family: var(--mono); font-size: 11.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
-    .bar-delta { color: var(--fg); font-weight: 600; text-align: right; font-family: var(--mono); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+    .bar-value { color: var(--fg-secondary); text-align: right; font-family: var(--mono); font-size: 12.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .bar-delta { color: var(--fg); font-weight: 600; text-align: right; font-family: var(--mono); font-size: 12.5px; font-variant-numeric: tabular-nums; }
 
     /* ── 상세 목록 ── */
     .deep-dive {
@@ -367,9 +368,9 @@
       border: 1px solid var(--border-light);
       border-radius: 8px;
       display: grid;
-      grid-template-columns: 92px 1fr;
+      grid-template-columns: 100px 1fr;
       gap: 6px 12px;
-      font-size: 12.5px;
+      font-size: 14px;
     }
     .deep-dive dt { color: var(--fg-muted); }
     .deep-dive dd { color: var(--fg-secondary); }
@@ -377,14 +378,14 @@
     /* ── 인정받은 것 ── */
     .rec { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
     .rec li {
-      font-size: 13px; line-height: 1.5; color: var(--fg-secondary);
+      font-size: 14px; line-height: 1.5; color: var(--fg-secondary);
       background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px;
       padding: 6px 12px;
     }
     .rec li b { color: var(--fg-accent); font-weight: 600; margin-right: 6px; }
     .rec a { color: var(--fg); font-weight: 500; text-decoration: none; }
     .rec a:hover { text-decoration: underline; }
-    .tl-note { font-size: 13.5px; color: var(--fg-secondary); margin-top: 14px; }
+    .tl-note { font-size: 14px; color: var(--fg-secondary); margin-top: 14px; }
     .tl-note b { color: var(--fg); font-weight: 600; }
     .cert-more { margin-top: 14px; }
     .cert-more summary { cursor: pointer; list-style: none; font-size: 13px; color: var(--fg-muted); }
@@ -414,23 +415,23 @@
     .hw li b::before {
       content: "0" counter(hw);
       font-family: 'IBM Plex Mono', ui-monospace, monospace;
-      font-size: 12px; font-weight: 600; color: var(--fg-accent);
+      font-size: 12.5px; font-weight: 600; color: var(--fg-accent);
       margin-right: 8px;
     }
-    .hw li span { display: block; font-size: 13.5px; color: var(--fg-secondary); word-break: keep-all; }
+    .hw li span { display: block; font-size: 14px; color: var(--fg-secondary); word-break: keep-all; }
     .hw li a { color: var(--fg-accent); text-decoration: none; font-weight: 600; white-space: nowrap; }
 
     /* ── Career ── */
     .tl-bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; }
     .tl-bar span { display: block; height: 100%; }
-    .tl-axis { display: flex; justify-content: space-between; font-size: 11px; color: var(--fg-muted); margin-top: 6px; }
+    .tl-axis { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--fg-muted); margin-top: 6px; }
     .tl-legend {
       list-style: none;
       display: flex;
       flex-wrap: wrap;
       gap: 6px 20px;
       margin-top: 12px;
-      font-size: 12.5px;
+      font-size: 13px;
       color: var(--fg-secondary);
     }
     .tl-legend li { display: flex; align-items: center; gap: 7px; }
@@ -477,17 +478,17 @@
       margin: 2px 0;
     }
     .career-desc {
-      font-size: 13px;
+      font-size: 14px;
       color: var(--fg-secondary);
       margin: 4px 0;
     }
     .career-stack {
-      font-size: 12px;
+      font-size: 13px;
       color: var(--fg-muted);
       margin: 4px 0 8px;
     }
     .career-projects {
-      font-size: 13px;
+      font-size: 14px;
       color: var(--fg-secondary);
       padding-left: 16px;
       list-style: none;
@@ -502,20 +503,20 @@
     .career-projects.cp-list { padding-left: 0; }
     .career-projects li.cp {
       display: grid;
-      grid-template-columns: 100px 1fr;
+      grid-template-columns: 112px 1fr;
       gap: 0 12px;
       margin-bottom: 8px;
     }
     .career-projects li.cp::before { content: none; }
-    .cp-label { color: var(--fg-muted); font-size: 12.5px; padding-top: 1px; }
+    .cp-label { color: var(--fg-muted); font-size: 13px; padding-top: 1px; }
     .cp-body { color: var(--fg-secondary); }
-    .cp-body, .case-sub, .deep-dive dd, .flow li, .bs-sum { word-break: keep-all; overflow-wrap: break-word; }
+    .cp-body, .case-sub, .deep-dive dd, .flow li, .bs-sum, .rec li, .tl-note { word-break: keep-all; overflow-wrap: break-word; }
 
     .career-compact { margin-bottom: 14px; }
     .career-compact:last-child { margin-bottom: 0; }
     .career-compact .career-header { margin-bottom: 2px; }
     .career-compact-projects {
-      font-size: 12px;
+      font-size: 14px;
       color: var(--fg-muted);
       margin-top: 2px;
     }
@@ -542,16 +543,16 @@
     }
     .project-year {
       font-family: var(--mono);
-      font-size: 11px;
+      font-size: 12.5px;
       color: var(--fg-muted);
     }
     .project-stack {
-      font-size: 12px;
+      font-size: 13px;
       color: var(--fg-muted);
       margin: 2px 0 4px;
     }
     .project-desc {
-      font-size: 13px;
+      font-size: 14px;
       color: var(--fg-secondary);
       padding-left: 14px;
       list-style: none;
@@ -587,15 +588,15 @@
       gap: 16px;
     }
     .cert-name { font-size: 14px; font-weight: 600; }
-    .cert-issuer { font-size: 12px; color: var(--fg-muted); }
-    .cert-date { font-family: var(--mono); font-size: 11px; color: var(--fg-muted); }
+    .cert-issuer { font-size: 13px; color: var(--fg-muted); }
+    .cert-date { font-family: var(--mono); font-size: 12.5px; color: var(--fg-muted); }
 
     /* ── 푸터 ── */
     .footer {
       margin-top: 64px;
       padding-top: 16px;
       border-top: 1px solid var(--border);
-      font-size: 11px;
+      font-size: 12.5px;
       color: var(--fg-muted);
       text-align: center;
     }
@@ -619,7 +620,7 @@
     }
     .toggle-btn:hover { color: var(--fg); border-color: var(--fg-muted); }
     .theme-toggle { right: 20px; }
-    .lang-toggle { right: 64px; font-size: 12px; font-weight: 600; }
+    .lang-toggle { right: 64px; font-size: 12.5px; font-weight: 600; }
 
     /* ── 인쇄 ── */
     @media print {
@@ -630,7 +631,7 @@
       }
       *, *::before { transition: none !important; }
       body { background: #fff; color: #1a1a1a; font-size: 11px; }
-      .container { padding: 0; max-width: 100%; }
+      .container { padding: 0; max-width: 100%; zoom: 0.92; }
       .toggle-btn, .no-print { display: none !important; }
       details::details-content { content-visibility: visible; display: block; }
       .chev, .jump, .case-link { display: none; }
@@ -643,10 +644,12 @@
       .band-item b { color: var(--fg-accent); font-size: 28px; }
       .band-item b small { font-size: 15px; }
       .band-item span { color: var(--fg-secondary); }
+      .band-item em { color: var(--fg-muted); }
       .section { margin-bottom: 24px; }
       .sec-title, .sec-sub, .ship-row, .bs-row, .fold > summary { break-after: avoid; }
       .ship-meta, .project-desc li, .flow, .chart, .deep-dive dd, .cp, .career-compact, .project-item, .hw li, .band { break-inside: avoid; }
       .tl-bar span, .tl-legend i, .bar-track, .bar-fill, .st-live::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .ship-head + .ship { break-before: avoid; break-inside: avoid; }
       .fold-body { padding: 16px 0 0; border-top: none; }
       .card { border-left: 0; border-right: 0; border-radius: 0; }
       .band { border-radius: 8px; }
@@ -654,10 +657,7 @@
       .ship-more { padding: 0 0 12px 134px; }
       .bs-row { grid-template-columns: 120px minmax(0, 1fr) 0; column-gap: 14px; padding: 10px 0; }
       .bs-more { padding: 0 0 14px 134px; }
-      .kc-row { grid-template-columns: 142px 112px 118px minmax(0, 1fr); column-gap: 12px; padding: 6px 0; break-inside: avoid; }
-      .kc-name { font-size: 13.5px; }
-      .kc-time { font-size: 11.5px; }
-      .kc-do { font-size: 12.5px; }
+      .kc-row { grid-template-columns: 162px 126px 128px minmax(0, 1fr); column-gap: 12px; padding: 6px 0; break-inside: avoid; }
       .fold > summary { padding: 0 0 4px; font-weight: 700; }
     }
 
@@ -702,7 +702,7 @@
         padding: 6px 10px 7px;
         margin-top: 4px;
       }
-      .ship-k { display: block; font-size: 11px; font-weight: 500; color: var(--fg-muted); margin-bottom: 1px; }
+      .ship-k { display: block; font-size: 12.5px; font-weight: 500; color: var(--fg-muted); margin-bottom: 1px; }
       .ship-more { padding: 0 16px 18px; }
 
       .bs-row { grid-template-columns: minmax(0, 1fr) 16px; row-gap: 2px; padding: 14px 16px; }
@@ -726,7 +726,7 @@
       .deep-dive dd { margin-bottom: 8px; }
       .flow { flex-direction: column; gap: 20px; }
       .flow li + li::before { content: "↓"; left: 50%; top: -17px; transform: translateX(-50%); }
-      .bar-row { grid-template-columns: 1fr 88px 36px; gap: 2px 8px; }
+      .bar-row { grid-template-columns: 1fr 96px 40px; gap: 2px 8px; }
       .bar-label { grid-column: 1 / -1; }
     }
   </style>
@@ -772,17 +772,17 @@
 
     <!-- ====== 전환점 띠 ====== -->
     <section class="band">
-      <span class="band-label num" data-i18n="band_label">2025.07 — AI 전환점</span>
+      <span class="band-label num" data-i18n="band_label">2025 ~ 2026 주요 성과</span>
       <div class="band-grid">
-        <div class="band-item" data-i18n="band_3"><b>21<small>개</small></b><span>Claude Code 규칙을 표준화한 팀 저장소</span></div>
-        <div class="band-item" data-i18n="band_2"><b>3<small>개</small></b><span>새로 익힌 언어 — Swift · Kotlin · Rust (Rust로 운영 서비스 6개)</span></div>
-        <div class="band-item" data-i18n="band_1"><b>0<i>→</i>6<small>개</small></b><span>혼자 출시한 앱 (iOS·Android)</span></div>
+        <div class="band-item" data-i18n="band_1"><b>70<small>%</small><i>→</i>10<small>%</small></b><span>DB 부하</span><em>버핏서울 · 2025 ~ 2026</em></div>
+        <div class="band-item" data-i18n="band_2"><b>60~84<small>%</small></b><span>주요 API 응답 시간 단축</span><em>버핏서울 · 2025 ~ 2026</em></div>
+        <div class="band-item" data-i18n="band_3"><b>6<small>개</small></b><span>혼자 출시한 앱 (iOS·Android)</span><em>개인 프로젝트 · 2025.07 이후</em></div>
       </div>
     </section>
 
     <!-- ====== At Butfit Seoul ====== -->
     <section class="section">
-      <h2 class="sec-title">At Butfit Seoul</h2>
+      <h2 class="sec-title" data-i18n="h_bs">버핏서울에서 한 일</h2>
       <p class="sec-sub" data-i18n="bs_intro">DX개발팀 팀장 · 개발팀 6명 총괄 · 2023.11 ~ 현재</p>
       <div class="card">
 
@@ -859,7 +859,7 @@
         <details class="bs" id="case-rust">
           <summary class="bs-row">
             <span class="bs-title" data-i18n="bs_ru_title">Rust 마이크로서비스</span>
-            <span class="bs-sum" data-i18n="bs_ru_sum">AI 도입 뒤 새로 익힌 Rust로 운영 서비스 6개 — 인증·메시징 3·이벤트 처리·러닝 데이터, 커밋 97% 직접</span>
+            <span class="bs-sum" data-i18n="bs_ru_sum">AI 도입 뒤 새로 익힌 언어 3개(Swift·Kotlin·Rust) 중 Rust로 운영 서비스 6개 — 인증·메시징 3·이벤트 처리·러닝 데이터, 커밋 97% 직접</span>
             <span class="chev" aria-hidden="true"></span>
           </summary>
           <div class="bs-more">
@@ -974,7 +974,7 @@
 
     <!-- ====== Shipped ====== -->
     <section class="section" id="shipped">
-      <h2 class="sec-title">Shipped</h2>
+      <h2 class="sec-title" data-i18n="h_ship">출시한 제품</h2>
       <div class="card">
         <div class="ship-row ship-head" aria-hidden="true">
           <span class="ship-name" data-i18n="ship_h_name">프로젝트</span>
@@ -987,7 +987,7 @@
         <!-- Ireum -->
         <details class="ship">
           <summary class="ship-row">
-            <span class="ship-name"><b>Ireum</b><span class="st st-live">Live</span></span>
+            <span class="ship-name"><b>Ireum</b><span class="st st-live" data-i18n="st_live">운영 중</span></span>
             <span class="ship-desc" data-i18n="ship_ireum_desc">외국인에게 한국 이름을 지어 주는 앱 · iOS·Android</span>
             <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_ireum_time"><b>20일</b><small>첫 커밋 → 출시</small></span></span>
             <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_ireum_impact">App Store·Google Play 동시 출시 · 18개 언어</span></span>
@@ -1008,7 +1008,7 @@
         <!-- Koala Time -->
         <details class="ship">
           <summary class="ship-row">
-            <span class="ship-name"><b>Koala Time</b><span class="st st-live">Live</span></span>
+            <span class="ship-name"><b>Koala Time</b><span class="st st-live" data-i18n="st_live">운영 중</span></span>
             <span class="ship-desc" data-i18n="ship_koala_desc">집중을 돕고 폰 중독을 막는 앱 · iOS·Android</span>
             <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_koala_time"><b>27일</b><small>첫 커밋 → 출시</small></span></span>
             <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_koala_impact">App Store·Google Play 동시 출시 · 32개 언어(iOS)</span></span>
@@ -1029,7 +1029,7 @@
         <!-- Tando -->
         <details class="ship">
           <summary class="ship-row">
-            <span class="ship-name"><b>Tando</b><span class="st st-live">Live</span></span>
+            <span class="ship-name"><b>Tando</b><span class="st st-live" data-i18n="st_live">운영 중</span></span>
             <span class="ship-desc" data-i18n="ship_tando_desc">턴제 탱크 포격 게임 · iOS</span>
             <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_tando_time"><b>7일</b><small>착수 → 출시</small></span></span>
             <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_tando_impact">14개 언어 · Game Center 대전 · 출시 3주 만에 1.8.0</span></span>
@@ -1071,7 +1071,7 @@
         <!-- TripPing -->
         <details class="ship" id="case-trip">
           <summary class="ship-row">
-            <span class="ship-name"><b>TripPing</b><span class="st st-live">Live</span></span>
+            <span class="ship-name"><b>TripPing</b><span class="st st-live" data-i18n="st_live">운영 중</span></span>
             <span class="ship-desc" data-i18n="ship_trip_desc">문화유산·관광지 위치 기반 여행 앱 · iOS·Android</span>
             <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_trip_time"><b>77일</b><small>첫 커밋 → 출시</small></span></span>
             <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_trip_impact"><b>한국관광공사 관광데이터 활용 공모전 우수상</b><br>장소 16,927곳 · 10개 언어</span></span>
@@ -1111,7 +1111,7 @@
         <!-- PartyDeck -->
         <details class="ship">
           <summary class="ship-row">
-            <span class="ship-name"><b>PartyDeck</b><span class="st st-live">Live</span></span>
+            <span class="ship-name"><b>PartyDeck</b><span class="st st-live" data-i18n="st_live">운영 중</span></span>
             <span class="ship-desc" data-i18n="ship_party_desc">파티 카드 게임 · iOS</span>
             <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_party_time"><b>39일</b><small>첫 커밋 → 출시</small></span></span>
             <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_party_impact">16개 언어 · 질문 697개</span></span>
@@ -1131,7 +1131,7 @@
         <!-- mochiowl -->
         <details class="ship">
           <summary class="ship-row">
-            <span class="ship-name"><b>mochiowl</b><span class="st st-live">Live</span></span>
+            <span class="ship-name"><b>mochiowl</b><span class="st st-live" data-i18n="st_live">운영 중</span></span>
             <span class="ship-desc" data-i18n="ship_mochi_desc">가입 없는 무료 생활 도구 사이트 · Web</span>
             <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_mochi_time"><b>당일</b><small>착수·공개</small></span></span>
             <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_mochi_impact">14개 언어 · 196쪽 · 도구 11종</span></span>
@@ -1168,7 +1168,7 @@
 
         <!-- GateKeeper (회사) — 위 At Butfit Seoul 의 GateKeeper 로 이동 -->
         <a class="ship-row ship-link" href="#case-gk">
-          <span class="ship-name"><b>GateKeeper</b><span class="st st-live">Live</span><span class="st st-tag" data-i18n="ship_gk_badge">회사</span></span>
+          <span class="ship-name"><b>GateKeeper</b><span class="st st-live" data-i18n="st_live">운영 중</span><span class="st st-tag" data-i18n="ship_gk_badge">회사</span></span>
           <span class="ship-desc" data-i18n="ship_gk_desc">자체 IoT 출입 통제 · 버핏서울</span>
           <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_gk_time"><b>2026.02 ~</b><small>착수 → 운영 중</small></span></span>
           <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_gk_impact">4개 지점 16대 운영 · 14개 지점 33대 확산 중</span></span>
@@ -1177,7 +1177,7 @@
 
         <!-- MemoGuard (회사) — 위 At Butfit Seoul 의 로컬 모델 파인튜닝으로 이동 -->
         <a class="ship-row ship-link" href="#case-ft">
-          <span class="ship-name"><b>MemoGuard</b><span class="st st-live">Live</span><span class="st st-tag" data-i18n="ship_gk_badge">회사</span></span>
+          <span class="ship-name"><b>MemoGuard</b><span class="st st-live" data-i18n="st_live">운영 중</span><span class="st st-tag" data-i18n="ship_gk_badge">회사</span></span>
           <span class="ship-desc" data-i18n="ship_mg_desc">회원 메모 판정 API · Laya 파인튜닝</span>
           <span class="ship-time"><span class="ship-k" data-i18n="ship_h_time">개발 기간</span><span data-i18n="ship_mg_time"><b>2일</b><small>데이터 추출 → 운영 배포</small></span></span>
           <span class="ship-impact"><span class="ship-k" data-i18n="ship_h_impact">성과</span><span data-i18n="ship_mg_impact">실제 메모 3,000건 오탐 0</span></span>
@@ -1188,7 +1188,7 @@
 
     <!-- ====== How I Work ====== -->
     <section class="section">
-      <h2 class="sec-title">How I Work</h2>
+      <h2 class="sec-title" data-i18n="h_hw">일하는 방식</h2>
       <p class="hw-lede" data-i18n="hw_lede">모든 단계를 AI와 함께 — 결정과 승인은 사람이.</p>
         <ol class="hw">
           <li data-i18n="hw_1"><b>노트북을 덮어도 계속</b><span>Mac의 Claude Code·pi 세션이 계속 일하고, 자리를 비우면 폰에서 승인·질문에 답하고 새 일을 맡깁니다. 여기에 쓰는 앱도 직접 만들었습니다(iOS·Android).</span></li>
@@ -1201,7 +1201,7 @@
     <!-- ====== Career ====== -->
     <!-- 막대 조각은 실제 개월 수(2002.04 ~ 2026.12, 296개월) 비율 -->
     <section class="section">
-      <h2 class="sec-title">Career</h2>
+      <h2 class="sec-title" data-i18n="h_career">전체 경력</h2>
       <div class="tl-wrap">
         <div class="tl-bar" aria-hidden="true">
           <span style="flex:116;background:var(--tl-1)"></span>
@@ -1226,7 +1226,7 @@
       </div>
 
       <details class="card fold" id="career-all">
-        <summary><span data-i18n="fold_career">전체 경력 보기 (12곳)</span><span class="chev" aria-hidden="true"></span></summary>
+        <summary><span data-i18n="fold_career">회사별로 자세히 보기 (12곳)</span><span class="chev" aria-hidden="true"></span></summary>
         <div class="fold-body">
           <!-- 1. 버핏서울 -->
           <div class="career-item">
@@ -1383,7 +1383,7 @@
       </details>
 
       <details class="card fold">
-        <summary><span>Early projects (2002~2017)</span><span class="chev" aria-hidden="true"></span></summary>
+        <summary><span data-i18n="h_early">초기 프로젝트 (2002~2017)</span><span class="chev" aria-hidden="true"></span></summary>
         <div class="fold-body">
           <div class="project-grid">
             <div class="project-item">
@@ -1495,29 +1495,29 @@
 
     <!-- ====== Skills ====== -->
     <section class="section">
-      <h2 class="sec-title">Skills</h2>
+      <h2 class="sec-title" data-i18n="h_skills">기술</h2>
       <p class="skills-quote" data-i18n="skills_quote">언어는 도구일 뿐, 중요한 건 무엇을 만들 수 있는가입니다.</p>
       <div class="skills-grid">
         <span class="skill-label">AI</span>
         <span class="skill-items" data-i18n="skill_ai"><b>Claude Code · Claude API · MCP</b><br>Claude Code 팀 표준 도입(저장소 21개), Claude API 제품 기능·리서치 에이전트 운영, 로컬 오픈 모델(TTS·STT) 운용, 오픈 모델 Laya 파인튜닝(PyTorch MPS)·운영, 앱 6개 1인 출시</span>
-        <span class="skill-label">Language</span>
+        <span class="skill-label" data-i18n="sk_lang">언어</span>
         <span class="skill-items">Python, PHP, JavaScript, TypeScript, Swift, Kotlin, Rust, C</span>
-        <span class="skill-label">Database</span>
+        <span class="skill-label" data-i18n="sk_db">데이터베이스</span>
         <span class="skill-items">MySQL, PostgreSQL, MongoDB, Couchbase, Redis, Elasticsearch</span>
-        <span class="skill-label">Infra</span>
+        <span class="skill-label" data-i18n="sk_infra">인프라</span>
         <span class="skill-items">AWS, Linux, Docker, Nginx, GCP, Azure</span>
-        <span class="skill-label">Framework</span>
+        <span class="skill-label" data-i18n="sk_fw">프레임워크</span>
         <span class="skill-items">Django, FastAPI, Laravel, Flask, Express</span>
-        <span class="skill-label">Management</span>
+        <span class="skill-label" data-i18n="sk_mgmt">조직 관리</span>
         <span class="skill-items" data-i18n="skill_mgmt">최대 20명 규모 개발 조직 운영 경험, 현재 6명 팀 총괄 · 코드 리뷰, 아키텍처 의사결정, 채용</span>
-        <span class="skill-label">Architecture</span>
+        <span class="skill-label" data-i18n="sk_arch">아키텍처</span>
         <span class="skill-items" data-i18n="skill_arch">모놀리스→마이크로서비스 전환, Python→Rust 마이그레이션 설계</span>
       </div>
     </section>
 
     <!-- ====== Certifications ====== -->
     <section class="section">
-      <h2 class="sec-title">Certifications</h2>
+      <h2 class="sec-title" data-i18n="h_cert">자격증</h2>
       <div class="cert-grid">
         <div>
           <div class="cert-name">RHCE</div>
@@ -1560,6 +1560,22 @@
         rec_1: '<b>Award</b>KTO President’s Award — Excellence Award, Web/App track, 2026 Tourism Data Contest (TripPing)',
         rec_2: '<b>Talk</b>Couchbase APAC Partner Connect 2025 (Bali) — Butfit Seoul adoption story · <a href="https://www.couchbase.com/content/case-study-high-tech/butfitSeoul-case-study" target="_blank" rel="noopener">case study 🔗</a>',
 
+        // 제목·표시
+        h_bs: 'At Butfit Seoul',
+        h_ship: 'Shipped',
+        h_hw: 'How I Work',
+        h_career: 'Career',
+        h_skills: 'Skills',
+        h_cert: 'Certifications',
+        h_early: 'Early projects (2002~2017)',
+        st_live: 'Live',
+        sk_lang: 'Language',
+        sk_db: 'Database',
+        sk_infra: 'Infra',
+        sk_fw: 'Framework',
+        sk_mgmt: 'Management',
+        sk_arch: 'Architecture',
+
         // 주요 경력
         kc_title: 'Career highlights',
         kc1_name: 'Butfit Seoul',
@@ -1575,10 +1591,10 @@
         kc_all: 'See all 12 companies ↓',
 
         // 전환점 띠
-        band_label: '2025.07 — The AI turning point',
-        band_1: '<b>0<i>→</i>6</b><span>apps shipped solo (iOS · Android)</span>',
-        band_2: '<b>3</b><span>new languages picked up — Swift · Kotlin · Rust (6 production services in Rust)</span>',
-        band_3: '<b>21</b><span>team repos standardized on Claude Code rules</span>',
+        band_label: '2025 ~ 2026 key results',
+        band_1: '<b>70<small>%</small><i>→</i>10<small>%</small></b><span>DB load</span><em>Butfit Seoul · 2025 ~ 2026</em>',
+        band_2: '<b>60–84<small>%</small></b><span>lower latency on key APIs</span><em>Butfit Seoul · 2025 ~ 2026</em>',
+        band_3: '<b>6</b><span>apps shipped solo (iOS · Android)</span><em>Personal projects · since 2025.07</em>',
 
         // Shipped
         ship_h_name: 'Project',
@@ -1645,7 +1661,7 @@
         bs_pf_title: 'Performance & infra',
         bs_pf_sum: 'Zero-downtime RDS → Aurora, DB load 70% → 10%, key API latency down 60–84%, about ₩1.3M/month saved by replacing external services',
         bs_ru_title: 'Rust microservices',
-        bs_ru_sum: 'Six production services in Rust, a language I picked up after adopting AI — auth, 3 messaging, event processing, running data; 97% of commits mine',
+        bs_ru_sum: 'Six production services in Rust, one of 3 languages I picked up after adopting AI (Swift, Kotlin, Rust) — auth, 3 messaging, event processing, running data; 97% of commits mine',
         bs_ru_t1: 'What',
         bs_ru_t2: 'Services',
         bs_ru_t3: 'Stack',
